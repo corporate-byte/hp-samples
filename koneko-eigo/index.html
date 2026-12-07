@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>こねこ英語教室｜西京区 桂坂・洛西の英語教室（ご提案用サンプル）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf8f2;--ink:#1f2630;--red:#c13a2c;--sky:#e4ebef;--line:#dedad0;--mute:#66686b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;overflow-x:clip}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8}
+h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
+h1,h2,h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;word-break:auto-phrase;text-wrap:pretty}
+button{border-radius:4px;transition:all .25s ease}
+button:hover{opacity:.8;transform:translateY(-2px)}
+img{display:block;max-width:100%;height:auto}
+section{padding:100px 6%}
+@media (max-width:768px){section{padding:64px 5%}}
+a{color:inherit}
+p{margin:0 0 1em}
+.in{max-width:1100px;margin:0 auto}
+.en{font-family:"Libre Baskerville",serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:3px;background:var(--red);color:#fff;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.04em;border:1px solid var(--red);transition:all .25s ease}
+.btn:hover{opacity:.85;transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--ink);border-color:var(--ink)}
+.ph{background:#d8d6cf;position:relative}
+.ph::after{content:attr(data-l);position:absolute;left:12px;right:12px;bottom:10px;font-size:11px;color:#67655e;line-height:1.5}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.fade.on{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.fade{opacity:1;transform:none}}
+
+.sample{background:var(--ink);color:#dfe2e6;font-size:12px;padding:8px 5%;line-height:1.6}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 6%}
+.logo{text-decoration:none;font-family:"Zen Kaku Gothic New";font-weight:900;font-size:21px;line-height:1.3}
+.logo small{display:block;font-family:"Noto Sans JP";font-weight:400;font-size:11px;color:var(--mute);letter-spacing:.06em}
+.nav{display:flex;gap:26px;font-size:14px;align-items:center}
+.nav a{text-decoration:none;transition:color .25s}.nav a:hover{color:var(--red)}
+@media (max-width:900px){.nav{display:none}}
+
+/* hero: phonics blending as the visual */
+.hero{padding:64px 6% 96px}
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.blend{display:flex;align-items:baseline;gap:14px;font-family:"Libre Baskerville";font-weight:700;font-size:clamp(64px,9vw,128px);line-height:1}
+.blend span{border-bottom:4px solid var(--ink);padding:0 4px 10px}
+.blend i{font-style:normal;font-size:.35em;color:var(--mute)}
+.blend .w{color:var(--red);border-bottom-color:var(--red)}
+.sound{display:flex;gap:14px;margin-top:14px;font-size:13px;color:var(--mute);font-family:"Libre Baskerville";font-style:italic}
+.hero h1{font-size:clamp(28px,3.4vw,42px);line-height:1.5;margin-bottom:22px}
+.hero p{font-size:15.5px;max-width:31em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+@media (max-width:860px){.hero .in{grid-template-columns:1fr;gap:40px}.hero{padding-top:40px}}
+
+/* about: sky band with photo + two facts */
+.about{background:var(--sky)}
+.about .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.about .ph{aspect-ratio:3/2}
+.about h2{font-size:clamp(25px,3vw,34px);margin-bottom:20px}
+.about p{font-size:15px}
+.about .nums{display:flex;gap:40px;margin-top:26px;padding-top:20px;border-top:1px solid #c7d2d8}
+.about .nums b{display:block;font-family:"Libre Baskerville";font-size:34px;line-height:1.1}
+.about .nums span{font-size:13px;color:var(--mute)}
+@media (max-width:860px){.about .in{grid-template-columns:1fr;gap:28px}}
+
+/* plans: comparison table */
+.plans h2{font-size:clamp(25px,3vw,34px)}
+.plans .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.plans .head p{margin:0;font-size:14px;color:var(--mute);max-width:30em}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:12px;color:var(--mute);font-weight:500;letter-spacing:.1em;border-bottom:2px solid var(--ink);padding-bottom:12px}
+tbody th{width:28%}
+tbody th .en{display:block;font-size:12px;color:var(--red);font-weight:400;font-style:italic;margin-bottom:4px}
+tbody th b{font-family:"Zen Kaku Gothic New";font-size:19px}
+td.who{width:20%;white-space:nowrap}
+@media (max-width:760px){
+  table,thead,tbody,tr,th,td{display:block}
+  thead{display:none}
+  tr{border-top:2px solid var(--ink);padding:18px 0 22px}
+  tbody th,td,td.who{width:auto;border:0;padding:4px 0;white-space:normal}
+  td.who{color:var(--mute);font-size:14px}
+}
+.plans .note{font-size:13px;color:var(--mute);margin-top:20px}
+
+/* flow: two column, left sticky title */
+.flow .in{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px}
+.flow h2{font-size:clamp(25px,3vw,34px)}
+.flow ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.flow li{counter-increment:s;display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.flow li::before{content:"Step " counter(s);font-family:"Libre Baskerville";font-style:italic;font-size:13px;color:var(--red);padding-top:3px}
+.flow li b{display:block;font-size:17px;margin-bottom:4px;font-family:"Zen Kaku Gothic New"}
+.flow li p{margin:0;font-size:14.5px}
+@media (max-width:860px){.flow .in{grid-template-columns:1fr;gap:24px}.flow li{grid-template-columns:1fr;gap:2px}}
+
+/* access + contact */
+.access{background:var(--ink);color:#eceef0}
+.access .in{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.access h2{font-size:clamp(25px,3vw,34px);margin-bottom:24px}
+.room{padding:18px 0;border-top:1px solid #444c57}
+.room b{display:block;font-family:"Zen Kaku Gothic New";font-size:18px;margin-bottom:4px}
+.room p{margin:0;font-size:14.5px;color:#c9ced4}
+.access .ct p{color:#c9ced4;font-size:15px}
+.access .ct .line{display:block;font-size:20px;text-decoration:none;padding:14px 0;border-bottom:1px solid #444c57;word-break:break-all;transition:color .25s}
+.access .ct .line:hover{color:#f0a79e}
+.access .ct .line small{display:block;font-size:12px;color:#9aa1aa}
+.access .btn{margin-top:26px}
+@media (max-width:860px){.access .in{grid-template-columns:1fr;gap:36px}.access .ct .line{font-size:17px}}
+footer{padding:32px 6%;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="sample">このページは、株式会社MambaLikeがこねこ英語教室様へのご提案用に制作したサンプルです。公式サイトではありません。掲載情報は公開情報をもとにしています。</div>
+
+<header class="hd">
+  <a class="logo" href="#">こねこ英語教室<small>京都市西京区　桂坂・洛西ニュータウン</small></a>
+  <nav class="nav"><a href="#about">教室について</a><a href="#plans">コース</a><a href="#flow">入会まで</a><a href="#access">教室・お問い合わせ</a></nav>
+</header>
+
+<section class="hero">
+  <div class="in">
+    <div class="fade" aria-hidden="true">
+      <div class="blend"><span>c</span><span>a</span><span>t</span><i>→</i><span class="w">cat</span></div>
+      <div class="sound"><span>/k/</span><span>/æ/</span><span>/t/</span></div>
+    </div>
+    <div>
+      <h1>音から読める英語を、<br>オールイングリッシュの授業で。</h1>
+      <p>こねこ英語教室は、西京区の桂坂と洛西ニュータウンで20年続く英語教室です。フォニックスで文字と音のつながりを身につけ、授業はすべて英語で進めます。小学1年生から中学3年生、そして大人の方まで通っていただけます。</p>
+      <div class="acts">
+        <a class="btn" href="mailto:nekokit@zmail.plala.or.jp?subject=%E4%BD%93%E9%A8%93%E3%83%BB%E8%A6%8B%E5%AD%A6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+        <a class="btn out" href="tel:09036537490">電話 090-3653-7490</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="in">
+    <div class="ph fade" data-l="教室の写真（授業中のテーブルとホワイトボード）"></div>
+    <div class="fade">
+      <h2>読む・聞く・話すを、<br>音のところから積み上げる。</h2>
+      <p>児童英語のクラスでは、mpi（旧 松香フォニックス研究所）のメソッドを取り入れています。アルファベットの文字と音のつながりから、英語を読む力を育てていきます。</p>
+      <p>授業はオールイングリッシュ。教室では英語でやりとりする時間を大切にしています。</p>
+      <div class="nums">
+        <div><b>20</b><span>年続く教室</span></div>
+        <div><b>2</b><span>か所の教室（桂坂・洛西）</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="in">
+    <div class="head">
+      <h2>3つのコース</h2>
+      <p>月謝や時間割は、メールかお電話でお問い合わせください。</p>
+    </div>
+    <table class="fade">
+      <thead><tr><th>コース</th><th>対象</th><th>内容</th></tr></thead>
+      <tbody>
+        <tr><th><span class="en">Plan 01</span><b>児童英語</b></th><td class="who">小学1年〜中学3年</td><td>mpiのフォニックスで、音と文字を結びつけながら英語を学びます。授業はオールイングリッシュで、コミュニケーションを重視しています。</td></tr>
+        <tr><th><span class="en">Plan 02</span><b>Japanese for English</b></th><td class="who">お問い合わせください</td><td>英語を学ぶ土台になる、ことばで考える力を国語の指導で鍛えます。</td></tr>
+        <tr><th><span class="en">Plan 03</span><b>大人の英語</b></th><td class="who">大人の方</td><td>学び直しや、英語で話す機会をつくりたい方に。昼間の時間帯にも通えます。</td></tr>
+      </tbody>
+    </table>
+    <p class="note">開講日：月曜〜土曜（日曜・祝日はお休み）</p>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="in">
+    <h2 class="fade">入会までの流れ</h2>
+    <ol class="fade">
+      <li><div><b>メールかお電話でご連絡</b><p>お子さまの学年、通いたい教室（桂坂・洛西）、気になっていることを教えてください。</p></div></li>
+      <li><div><b>コースや曜日のご相談</b><p>学年や目的に合わせて、通いやすいコースと曜日をご案内します。</p></div></li>
+      <li><div><b>クラスを決めて入会</b><p>月謝などの詳しいご案内も、このときにお伝えします。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <div class="in">
+    <div>
+      <h2>教室</h2>
+      <div class="room"><b>桂坂教室</b><p>京都市西京区大枝北沓掛町2-12-3<br>サンシティ桂坂参番館201</p></div>
+      <div class="room"><b>洛西教室</b><p>洛西ニュータウン 新林地区<br>くわしい場所はお問い合わせの際にご案内します。</p></div>
+    </div>
+    <div class="ct">
+      <h2>お問い合わせ</h2>
+      <p>お電話のほか、メールでのお問い合わせもお気軽にどうぞ。</p>
+      <a class="line" href="mailto:nekokit@zmail.plala.or.jp"><small>メール</small>nekokit@zmail.plala.or.jp</a>
+      <a class="line" href="tel:09036537490"><small>電話</small>090-3653-7490</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%AD%E3%81%93%E8%8B%B1%E8%AA%9E%E6%95%99%E5%AE%A4+%E4%BA%AC%E9%83%BD%E5%B8%82%E8%A5%BF%E4%BA%AC%E5%8C%BA%E5%A4%A7%E6%9E%9D%E5%8C%97%E6%B2%93%E6%8E%9B%E7%94%BA2-12-3" target="_blank" rel="noopener">桂坂教室の地図</a>
+    </div>
+  </div>
+</section>
+<footer>こねこ英語教室　京都市西京区</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>カフェ・ボーチカ｜谷町六丁目のロシア料理と喫茶（ご提案用サンプル）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@600;800&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3f0e9;--ink:#1e1c1a;--beet:#8b1e2d;--dill:#56613f;--line:#d9d3c7;--mute:#6b665e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;overflow-x:clip}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8}
+h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
+h1,h2,h3{margin:0;font-family:"Shippori Mincho B1",serif;font-weight:800;word-break:auto-phrase;text-wrap:pretty}
+button{border-radius:4px;transition:all .25s ease}
+button:hover{opacity:.8;transform:translateY(-2px)}
+img{display:block;max-width:100%;height:auto}
+section{padding:100px 6%}
+@media (max-width:768px){section{padding:64px 5%}}
+a{color:inherit}
+p{margin:0 0 1em}
+.in{max-width:1120px;margin:0 auto}
+.ru{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;color:var(--beet)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:2px;background:var(--beet);color:#fff;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.05em;border:1px solid var(--beet);transition:all .25s ease}
+.btn:hover{opacity:.85;transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.ph{background:#d3cec4;position:relative}
+.ph::after{content:attr(data-l);position:absolute;left:12px;right:12px;bottom:10px;font-size:11px;color:#69645b;line-height:1.5}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.fade.on{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--beet);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.fade{opacity:1;transform:none}}
+
+.sample{background:var(--ink);color:#d9d5cd;font-size:12px;padding:8px 5%;line-height:1.6}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 6%;border-bottom:1px solid var(--line)}
+.logo{text-decoration:none;font-family:"Shippori Mincho B1";font-weight:800;font-size:22px;line-height:1.2}
+.logo span{display:block;font-family:"Noto Sans JP";font-weight:400;font-size:11px;color:var(--mute);letter-spacing:.1em;margin-top:4px}
+.nav{display:flex;gap:28px;font-size:14px}
+.nav a{text-decoration:none;transition:color .25s}.nav a:hover{color:var(--beet)}
+@media (max-width:860px){.nav{display:none}}
+
+/* hero: big type left, tall photo right, hours ticket overlapping */
+.hero{padding:72px 6% 90px}
+.hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end}
+.hero .kick{font-size:13px;letter-spacing:.14em;color:var(--mute);margin-bottom:22px}
+.hero h1{font-size:clamp(34px,4.6vw,60px);line-height:1.38;margin-bottom:28px}
+.hero h1 em{font-style:normal;color:var(--beet)}
+.hero .lead{font-size:15.5px;max-width:31em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .pic{position:relative}
+.hero .pic .ph{aspect-ratio:4/5}
+.ticket{position:absolute;left:-40px;bottom:-34px;background:var(--paper);border:1px solid var(--ink);padding:16px 22px;font-size:13px;line-height:1.7}
+.ticket b{font-family:"Shippori Mincho B1";font-size:15px}
+@media (max-width:860px){.hero .in{grid-template-columns:1fr;gap:36px}.ticket{left:12px;bottom:-24px}.hero{padding-bottom:70px}}
+
+/* menu as a bilingual card */
+.menu{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.menu h2{font-size:clamp(27px,3.2vw,40px)}
+.menu .top p{max-width:30em;font-size:14px;color:var(--mute);margin:0}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px;padding:40px 0;border-top:1px solid var(--ink)}
+.dish:last-child{border-bottom:1px solid var(--ink)}
+.dish .name .ru{font-size:30px;display:block;line-height:1.2;margin-bottom:8px}
+.dish .name h3{font-size:22px}
+.dish .name small{display:block;font-size:12px;color:var(--mute);margin-top:6px;letter-spacing:.08em}
+.dish .desc{display:grid;grid-template-columns:1fr 200px;gap:32px;align-items:start}
+.dish .desc p{font-size:15px;margin:0}
+.dish .desc .ph{aspect-ratio:4/3}
+@media (max-width:860px){.dish{grid-template-columns:1fr;gap:16px;padding:32px 0}.dish .desc{grid-template-columns:1fr;gap:18px}.dish .desc .ph{max-width:none}}
+.menu .note{font-size:13px;color:var(--mute);margin-top:22px}
+
+/* room: photo wide + text column offset */
+.room .in{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:center}
+.room .ph{aspect-ratio:3/2}
+.room h2{font-size:clamp(26px,3vw,36px);margin-bottom:22px}
+.room p{font-size:15px}
+.room .voice{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media (max-width:860px){.room .in{grid-template-columns:1fr;gap:28px}}
+
+/* facts table */
+.facts{background:var(--ink);color:#ece8e0}
+.facts .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.facts h2{font-size:clamp(26px,3vw,36px);margin-bottom:18px}
+.facts .sub{font-size:14px;color:#b6b0a5}
+.week{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid #4a4640;margin-bottom:28px}
+.week div{padding:12px 4px;text-align:center;font-size:13px;border-right:1px solid #4a4640;line-height:1.5}
+.week div:last-child{border-right:0}
+.week b{display:block;font-family:"Shippori Mincho B1";font-size:17px;margin-bottom:4px}
+.week .off{color:#8a847a}
+.week .on b{color:#e6a0a8}
+dl{margin:0;display:grid;grid-template-columns:7.5em 1fr;row-gap:14px;font-size:15px}
+dt{color:#b6b0a5;font-size:13px;padding-top:2px}
+dd{margin:0}
+.facts .btn.line{color:#ece8e0;border-color:#ece8e0}
+.facts .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+@media (max-width:860px){.facts .in{grid-template-columns:1fr;gap:30px}dl{grid-template-columns:6.5em 1fr}.week div{font-size:11px;padding:10px 2px}.week b{font-size:15px}}
+
+footer{padding:36px 6%;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="sample">このページは、株式会社MambaLikeがカフェ・ボーチカ様へのご提案用に制作したサンプルです。公式サイトではありません。掲載情報は公開情報をもとにしています。</div>
+
+<header class="hd">
+  <a class="logo" href="#">カフェ・ボーチカ<span>谷町六丁目　ロシア料理と喫茶</span></a>
+  <nav class="nav"><a href="#menu">料理</a><a href="#room">お店</a><a href="#info">営業日・アクセス</a></nav>
+</header>
+
+<section class="hero">
+  <div class="in">
+    <div>
+      <p class="kick">谷町六丁目駅から歩いて1分ほど／14席</p>
+      <h1>谷六で、<em>ボルシチ</em>の<br>お昼ごはんを。</h1>
+      <p class="lead">2014年7月から、谷町六丁目でロシアの料理を出している小さな喫茶店です。七種類の野菜を煮込んだボルシチ、季節で具が変わるピロシキ、ビーフストロガノフ。お昼はランチで、夜はお食事で。</p>
+      <div class="acts">
+        <a class="btn" href="https://www.instagram.com/cafe.bochika/" target="_blank" rel="noopener">今日のお知らせ（Instagram）</a>
+        <a class="btn line" href="#info">営業日を見る</a>
+      </div>
+    </div>
+    <div class="pic">
+      <div class="ph" data-l="ボルシチの写真（真上から、器ごと）"></div>
+      <div class="ticket"><b>昼 12:00–14:00</b>　<b>夜 18:00–22:00</b><br>火〜土曜営業／日・月曜休み</div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="in">
+    <div class="top">
+      <h2>はじめての方に、<br>まず食べてほしい三皿。</h2>
+      <p>ロシア料理がはじめての方にも頼みやすい、定番の料理です。メニューと価格は時期によって変わるため、最新のものは店頭とInstagramでご確認ください。</p>
+    </div>
+
+    <div class="dish fade">
+      <div class="name"><span class="ru">Борщ</span><h3>ボルシチ</h3><small>BORSCHT</small></div>
+      <div class="desc">
+        <p>赤い色が目をひく、ロシアを代表するスープ。七種類の野菜をじっくり煮込んで作ります。お昼は「ボルシチランチ」としてお出ししています。</p>
+        <div class="ph" data-l="ボルシチランチ"></div>
+      </div>
+    </div>
+
+    <div class="dish fade">
+      <div class="name"><span class="ru">Пирожки</span><h3>ピロシキ</h3><small>PIROZHKI</small></div>
+      <div class="desc">
+        <p>包む具は季節によって変わります。今の具はInstagramでお知らせしています。ピロシキを主役にしたランチもあります。</p>
+        <div class="ph" data-l="ピロシキを割った断面"></div>
+      </div>
+    </div>
+
+    <div class="dish fade">
+      <div class="name"><span class="ru">Бефстроганов</span><h3>ビーフストロガノフ</h3><small>BEEF STROGANOFF</small></div>
+      <div class="desc">
+        <p>店名をつけた「ボーチカランチ」に入る一皿です。少ししっかり食べたい日のお昼に。</p>
+        <div class="ph" data-l="ボーチカランチの一式"></div>
+      </div>
+    </div>
+    <p class="note">お支払いは現金のみです（クレジットカード・電子マネー・QR決済はご利用いただけません）。</p>
+  </div>
+</section>
+
+<section class="room" id="room">
+  <div class="in">
+    <div class="ph fade" data-l="店内の写真（マトリョーシカの棚とカウンター）"></div>
+    <div class="fade">
+      <h2>マトリョーシカの並ぶ、<br>14席の店内。</h2>
+      <p>席は14席。壁や棚には、マトリョーシカをはじめロシアの小物を置いています。おひとりでのランチにも、気軽にどうぞ。</p>
+      <p>空堀商店街や谷町筋の散歩の途中にも寄りやすい場所です。</p>
+      <p class="voice">食べログ・Rettyの口コミでは、店長の気さくな接客にふれる声が多く寄せられています。（口コミより要約）</p>
+    </div>
+  </div>
+</section>
+
+<section class="facts" id="info">
+  <div class="in">
+    <div>
+      <h2>営業日・アクセス</h2>
+      <p class="sub">臨時のお休みや貸切は、Instagramでお知らせします。お出かけ前に一度ご確認ください。</p>
+    </div>
+    <div>
+      <div class="week" aria-label="営業日">
+        <div class="off"><b>月</b>休み</div>
+        <div class="on"><b>火</b>昼・夜</div>
+        <div class="on"><b>水</b>昼・夜</div>
+        <div class="on"><b>木</b>昼・夜</div>
+        <div class="on"><b>金</b>昼・夜</div>
+        <div class="on"><b>土</b>昼・夜</div>
+        <div class="off"><b>日</b>休み</div>
+      </div>
+      <dl>
+        <dt>昼</dt><dd>12:00〜14:00</dd>
+        <dt>夜</dt><dd>18:00〜22:00</dd>
+        <dt>住所</dt><dd>大阪市中央区谷町6-6-10</dd>
+        <dt>最寄り駅</dt><dd>地下鉄谷町線・長堀鶴見緑地線「谷町六丁目」駅から約75m</dd>
+        <dt>席数</dt><dd>14席</dd>
+        <dt>お支払い</dt><dd>現金のみ</dd>
+      </dl>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%9C%E3%83%BC%E3%83%81%E3%82%AB+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%B0%B7%E7%94%BA6-6-10" target="_blank" rel="noopener">地図を開く</a>
+        <a class="btn line" href="https://tabelog.com/osaka/A2701/A270204/27081513/" target="_blank" rel="noopener">電話番号・ご予約（食べログ）</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><span>カフェ・ボーチカ　大阪市中央区谷町6-6-10</span><span>Instagram <a href="https://www.instagram.com/cafe.bochika/" target="_blank" rel="noopener">@cafe.bochika</a></span></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
