@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>池本書道教室｜宇治市 小倉・木幡南山の書道教室（ご提案用サンプル）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--washi:#f4f2ec;--sumi:#1f1e1c;--shu:#b23a26;--usuzumi:#8a8680;--line:#d9d5cc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--washi);color:var(--sumi);font-size:16px;overflow-x:clip}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8}
+h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
+h1,h2,h3{margin:0;font-family:"Shippori Mincho B1",serif;word-break:auto-phrase;text-wrap:pretty}
+button{border-radius:4px;transition:all .25s ease}
+button:hover{opacity:.8;transform:translateY(-2px)}
+img{display:block;max-width:100%;height:auto}
+section{padding:100px 6%}
+@media (max-width:768px){section{padding:64px 5%}}
+a{color:inherit}
+p{margin:0 0 1em}
+.in{max-width:1080px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:3px;background:var(--sumi);color:#fff;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.06em;transition:all .25s ease;border:1px solid var(--sumi)}
+.btn:hover{opacity:.85;transform:translateY(-2px)}
+.btn.line{background:#06c755;border-color:#06c755}
+.btn.ghost{background:transparent;color:var(--sumi)}
+.ph{background:#d6d3cc;position:relative;aspect-ratio:4/3}
+.ph::after{content:attr(data-l);position:absolute;left:12px;right:12px;bottom:10px;font-size:11px;color:#6f6b65;line-height:1.5}
+.label{font-size:13px;letter-spacing:.2em;color:var(--shu);margin:0 0 14px;font-weight:500}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.fade.on{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.fade{opacity:1;transform:none}}
+
+.sample{background:var(--sumi);color:#e8e5df;font-size:12px;padding:8px 5%;line-height:1.6;text-align:center}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 6%;border-bottom:1px solid var(--line)}
+.logo{text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:22px;line-height:1.2}
+.logo small{display:block;font-family:"Noto Sans JP";font-weight:400;font-size:11px;letter-spacing:.12em;color:var(--usuzumi)}
+.nav{display:flex;gap:26px;font-size:14px}
+.nav a{text-decoration:none;transition:color .25s}.nav a:hover{color:var(--shu)}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:600px){.hd .btn{display:none}}
+
+/* hero: vertical headline + photo */
+.hero{padding:72px 6% 100px}
+.hero .in{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:start}
+.hero h1{writing-mode:vertical-rl;font-size:clamp(34px,4.2vw,54px);line-height:1.6;font-weight:800;height:9.5em;letter-spacing:.12em}
+.hero h1 em{font-style:normal;color:var(--shu)}
+.hero .right .ph{aspect-ratio:16/10}
+.hero .lead{margin:32px 0 28px;max-width:34em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .stamp{display:inline-block;margin-top:34px;font-size:13px;color:var(--usuzumi);border-top:1px solid var(--line);padding-top:14px}
+.hero .stamp b{color:var(--sumi);font-weight:500}
+@media (max-width:860px){.hero{padding:40px 5% 64px}.hero .in{grid-template-columns:1fr;gap:28px}.hero h1{writing-mode:horizontal-tb;height:auto;letter-spacing:.04em;font-size:30px;line-height:1.5}}
+
+/* tebura: no-tools explained in a ledger */
+.tebura{background:#fff}
+.tebura .in{display:grid;grid-template-columns:1fr 1.3fr;gap:72px}
+.tebura h2{font-size:clamp(26px,3vw,36px)}
+.ledger{border-top:2px solid var(--sumi)}
+.ledger div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ledger dt{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17px}
+.ledger dd{margin:0;font-size:15px}
+@media (max-width:860px){.tebura .in{grid-template-columns:1fr;gap:32px}.ledger div{grid-template-columns:1fr;gap:4px}}
+
+/* timetable */
+.tt .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.tt h2{font-size:clamp(26px,3vw,36px)}
+.legend{font-size:13px;color:var(--usuzumi);display:flex;gap:18px;flex-wrap:wrap}
+.legend b{font-weight:700;color:var(--sumi)}
+.rooms{display:grid;grid-template-columns:3fr 1fr;gap:48px}
+.room h3{font-size:20px;margin-bottom:4px}
+.room .where{font-size:13px;color:var(--usuzumi);margin-bottom:18px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rooms .room:last-child .days{grid-template-columns:1fr}
+.day h4{margin:0 0 6px;font-family:"Shippori Mincho B1",serif;font-size:26px;font-weight:800;border-bottom:2px solid var(--sumi);padding-bottom:4px}
+.day ul{list-style:none;margin:0;padding:0}
+.day li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;font-variant-numeric:tabular-nums}
+.day li .s{font-weight:700;width:1.4em;text-align:center}
+.day li .s.x{color:var(--usuzumi);font-weight:400}
+.day li.full{color:var(--usuzumi)}
+.day small{display:block;font-size:12px;color:var(--usuzumi);margin-top:8px;line-height:1.6}
+.tt .note{margin-top:32px;font-size:13px;color:var(--usuzumi)}
+@media (max-width:860px){.rooms{grid-template-columns:1fr;gap:40px}.days{grid-template-columns:1fr;gap:28px}}
+
+/* fees: three rows, asymmetric */
+.fees{background:var(--sumi);color:#ece9e3}
+.fees .in{display:grid;grid-template-columns:1fr 2fr;gap:64px}
+.fees .label{color:#e08a72}
+.fees h2{font-size:clamp(26px,3vw,36px)}
+.fees .side p{font-size:14px;color:#bdb8b0;margin-top:20px}
+.fee{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:26px 0;border-bottom:1px solid #3d3b38}
+.fee:first-child{border-top:1px solid #3d3b38}
+.fee h3{font-size:20px}
+.fee .yen{font-family:"Shippori Mincho B1",serif;font-size:30px;font-weight:700;white-space:nowrap;text-align:right}
+.fee .yen small{font-size:14px;font-family:"Noto Sans JP";font-weight:400;margin-left:4px}
+.fee p{grid-column:1/-1;margin:0;font-size:14px;color:#c9c4bc}
+.extra{margin-top:28px;font-size:14px;color:#c9c4bc}
+.extra table{border-collapse:collapse;margin-top:8px}
+.extra td{padding:4px 28px 4px 0;white-space:nowrap}
+@media (max-width:860px){.fees .in{grid-template-columns:1fr;gap:28px}.fee .yen{font-size:24px}}
+
+/* teacher */
+.teacher .in{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:start}
+.teacher .ph{aspect-ratio:4/5}
+.teacher h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:6px}
+.teacher .ruby{font-size:13px;color:var(--usuzumi);margin-bottom:24px}
+.grades{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--sumi);margin:24px 0 32px;width:fit-content;max-width:100%}
+.grades span{padding:10px 18px;font-size:14px;border-right:1px solid var(--sumi)}
+.grades span:last-child{border-right:0}
+.grades b{white-space:nowrap;font-family:"Shippori Mincho B1",serif;font-size:18px;margin-left:6px}
+.history{list-style:none;margin:0;padding:0;font-size:14px}
+.history li{display:grid;grid-template-columns:4.5em 1fr;gap:14px;padding:8px 0;border-bottom:1px dotted var(--line)}
+.history li span{color:var(--shu);font-variant-numeric:tabular-nums}
+@media (max-width:860px){.teacher .in{grid-template-columns:1fr;gap:32px}.teacher .ph{aspect-ratio:4/3}.grades{width:100%}.grades span{flex:1 1 100%;border-right:0;border-bottom:1px solid var(--sumi)}.grades span:last-child{border-bottom:0}}
+
+/* commission */
+.irai{background:#fff}
+.irai .in{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center}
+.irai h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:20px}
+.irai .list{font-family:"Shippori Mincho B1",serif;font-size:18px;line-height:2.2}
+.irai .list span{white-space:nowrap}
+.irai .list span:not(:last-child)::after{content:"／";color:var(--usuzumi);margin:0 .3em}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair .ph{aspect-ratio:3/4}
+@media (max-width:860px){.irai .in{grid-template-columns:1fr;gap:32px}}
+
+/* join */
+.join .in{max-width:860px}
+.join h2{font-size:clamp(26px,3vw,36px);margin-bottom:32px}
+.steps{border-left:2px solid var(--sumi);margin:0;padding:0 0 0 28px;list-style:none}
+.steps li{position:relative;padding:0 0 30px}
+.steps li::before{content:"";position:absolute;left:-35px;top:8px;width:12px;height:12px;background:var(--washi);border:2px solid var(--sumi)}
+.steps li:last-child{padding-bottom:0}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{font-size:15px;margin:0}
+.msg{background:#fff;border:1px solid var(--line);padding:16px 20px;margin-top:12px;font-size:14px;line-height:1.9}
+.join .acts{margin-top:40px;display:flex;gap:12px;flex-wrap:wrap}
+
+.ft{background:#e9e6df;padding:56px 6% 40px;font-size:14px}
+.ft .in{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.ft h3{font-size:18px;margin-bottom:10px}
+.ft p{margin:0 0 6px;color:#4a4744}
+.ft .copy{max-width:1080px;margin:40px auto 0;font-size:12px;color:var(--usuzumi)}
+@media (max-width:860px){.ft .in{grid-template-columns:1fr;gap:24px}}
+.sp-cta{display:none}
+@media (max-width:860px){.sp-cta{display:flex;position:sticky;bottom:0;z-index:5}.sp-cta a{flex:1;border-radius:0;min-height:54px}}
+</style>
+</head>
+<body>
+<div class="sample">このページは、株式会社MambaLikeが池本書道教室様へのご提案用に制作したサンプルです。公式サイトではありません。掲載情報は公開情報をもとにしています。</div>
+
+<header class="hd">
+  <a class="logo" href="#top">池本書道教室<small>宇治市 小倉教室・南山教室</small></a>
+  <nav class="nav" aria-label="ページ内"><a href="#tebura">教室のこと</a><a href="#time">時間割</a><a href="#fee">月謝</a><a href="#teacher">講師</a><a href="#join">体験の申込み</a></nav>
+  <a class="btn line" href="https://lin.ee/o1iLRwm" target="_blank" rel="noopener">LINEで体験申込み</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="in">
+    <h1 class="fade">筆も墨も、<br><em>教室に</em>あります。</h1>
+    <div class="right fade">
+      <div class="ph" data-l="写真：教室で半紙に向かう子どもたち（手元と机が入る横長の構図）"></div>
+      <p class="lead">宇治市の小倉と木幡南山で、5歳から大人まで毛筆・硬筆・ペン字を教えています。道具は教室で用意し、筆洗いも講師がするので、学校帰りにそのまま来られます。</p>
+      <div class="acts">
+        <a class="btn line" href="https://lin.ee/o1iLRwm" target="_blank" rel="noopener">LINEで体験を申し込む</a>
+        <a class="btn ghost" href="#time">空いている時間を見る</a>
+      </div>
+      <p class="stamp"><b>書美院</b> 段級位制 ／ 在籍 約120名 ／ 5歳〜70代</p>
+    </div>
+  </div>
+</section>
+
+<section class="tebura" id="tebura">
+  <div class="in">
+    <div class="fade">
+      <p class="label">教室のこと</p>
+      <h2>「自分の子を<br>託したい」と<br>思える教室に。</h2>
+    </div>
+    <dl class="ledger fade">
+      <div><dt>道具</dt><dd>墨汁・筆・硬筆用紙など一式を教室で用意しています。書道セットを買う必要はありません（高校生以上は筆と墨汁の購入をおすすめしています）。</dd></div>
+      <div><dt>筆洗い</dt><dd>講師が洗って手入れした筆を毎回お渡しします。汚れ物を持ち帰らずに済みます。</dd></div>
+      <div><dt>1枠の人数</dt><dd>生徒さんも講師もゆったり書ける人数にしぼっています。</dd></div>
+      <div><dt>級・段</dt><dd>書美院の段級位制で、硬筆と毛筆それぞれ毎月昇級のチャンスがあります。</dd></div>
+      <div><dt>学校の宿題</dt><dd>宿題の書き初めなどに取り組める日を設けています。夏と冬は八切り画仙紙にも挑戦します。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="tt" id="time">
+  <div class="in">
+    <div class="head fade">
+      <div><p class="label">時間割と空き状況</p><h2>曜日と時間を選べます</h2></div>
+      <p class="legend"><span><b>○</b> 空きあり</span><span><b>△</b> 残りわずか</span><span><b>×</b> 満席</span></p>
+    </div>
+    <div class="rooms">
+      <div class="room fade">
+        <h3>小倉教室</h3>
+        <p class="where">宇治市小倉町天王 ／ 水・木・土</p>
+        <div class="days">
+          <div class="day"><h4>水</h4><ul>
+            <li>16:00–17:00<span class="s">△</span></li>
+            <li>17:00–18:00<span class="s">△</span></li>
+            <li class="full">18:00–19:00<span class="s x">×</span></li>
+            <li>19:00–20:30<span class="s">△</span></li>
+          </ul><small>19:00の枠は月2回です。</small></div>
+          <div class="day"><h4>木</h4><ul>
+            <li>15:00–16:30<span class="s">△</span></li>
+            <li class="full">16:30–17:30<span class="s x">×</span></li>
+            <li>17:30–19:00<span class="s">○</span></li>
+          </ul><small>15:00は高校生以上を募集。17:30の枠は月2回です。</small></div>
+          <div class="day"><h4>土</h4><ul>
+            <li>14:30–15:30<span class="s">△</span></li>
+            <li>15:30–16:30<span class="s">△</span></li>
+            <li class="full">16:30–17:30<span class="s x">×</span></li>
+            <li class="full">17:30–18:30<span class="s x">×</span></li>
+          </ul><small>17:30は高校生以上を募集しています。</small></div>
+        </div>
+      </div>
+      <div class="room fade">
+        <h3>南山教室</h3>
+        <p class="where">宇治市木幡南山 ／ 金・子ども教室</p>
+        <div class="days">
+          <div class="day"><h4>金</h4><ul>
+            <li class="full">16:30–17:30<span class="s x">×</span></li>
+            <li class="full">17:30–18:30<span class="s x">×</span></li>
+            <li>18:30–19:30<span class="s">△</span></li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+    <p class="note fade">空き状況は現在のホームページ掲載内容をもとにしています。最新の空きはLINEでお問い合わせください。成人男性の方はご紹介のみ受け付けています。祝日はお休みです。</p>
+  </div>
+</section>
+
+<section class="fees" id="fee">
+  <div class="in">
+    <div class="side fade">
+      <p class="label">月謝</p>
+      <h2>入ってから<br>かかるお金</h2>
+      <p>月謝は口座振替です。月4回、月によっては3回になります。</p>
+    </div>
+    <div class="fade">
+      <div class="fee"><h3>かきかた<br><small style="font-family:'Noto Sans JP';font-weight:400;font-size:13px">5歳（年中後半〜年長）目安</small></h3><span class="yen">6,000<small>円／月</small></span><p>お手本は使わず、鉛筆の持ち方と線の練習から。添削をしながら正しい字の形を身につけます。</p></div>
+      <div class="fee"><h3>小学生・中学生</h3><span class="yen">6,000<small>円／月</small></span><p>書美院のお手本で、硬筆と毛筆の両方を学びます。中学生からは行書や実用的なボールペン字も。</p></div>
+      <div class="fee"><h3>高校生・大人</h3><span class="yen">7,000<small>円／月</small></span><p>ペン字か毛筆を選べます。日によって切り替えたり、熨斗（のし）の書き方を習ったりもできます。半紙は購入制です。</p></div>
+      <div class="extra">別途、書美院のお手本代（年額・初年度は月割り）がかかります。
+        <table><tr><td>児童</td><td>9,360円</td></tr><tr><td>一般 ペン字</td><td>14,880円</td></tr><tr><td>一般 毛筆</td><td>21,600円</td></tr></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="teacher" id="teacher">
+  <div class="in">
+    <div class="ph fade" data-l="写真：講師（筆を持つ手元か、教室での指導風景）"></div>
+    <div class="fade">
+      <p class="label">講師</p>
+      <h2>池本 沙織</h2>
+      <p class="ruby">いけもと さおり ／ 宇治市出身・書美院所属</p>
+      <p>5歳で書道を始め、2013年に教室を開きました。保育士・幼稚園教諭の資格を持ち、その経験を生かして一人ひとりの目標に合わせて教えています。目指しているのは、保護者の方が安心して送り出せて、子どもが待ち遠しくなる教室です。</p>
+      <div class="grades"><span>毛筆漢字<b>七段 錬士</b></span><span>毛筆仮名<b>五段 師範</b></span><span>ペン字<b>六段 修士</b></span></div>
+      <ul class="history">
+        <li><span>2005</span>保育士・幼稚園教諭二種免許を取得</li>
+        <li><span>2007</span>漢字・仮名・ペン字の師範免許を取得</li>
+        <li><span>2013</span>池本書道教室を開く</li>
+        <li><span>2022</span>漢字 錬士を取得</li>
+        <li><span>2024</span>ペン字 修士を取得</li>
+        <li><span>2026</span>第一回 池本書道教室作品展を開催</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="irai">
+  <div class="in">
+    <div class="fade">
+      <p class="label">書のご依頼</p>
+      <h2>教室のほかに、<br>書くお仕事も承ります。</h2>
+      <p class="list"><span>命名書</span><span>表札</span><span>賞状</span><span>ウェルカムボード</span><span>御祝儀袋</span><span>お祝いの額</span><span>横断幕</span><span>卒園式の式辞</span><span>名前入りTシャツ</span></p>
+      <p style="font-size:14px;color:var(--usuzumi)">内容と納期はLINEでご相談ください。</p>
+    </div>
+    <div class="pair fade">
+      <div class="ph" data-l="写真：命名書の作例"></div>
+      <div class="ph" data-l="写真：ウェルカムボードの作例"></div>
+    </div>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="in">
+    <p class="label fade">体験の申込み</p>
+    <h2 class="fade">まずは一度、書きに来てください。</h2>
+    <ol class="steps fade">
+      <li><h3>LINEで友だち追加</h3><p>下のボタンから教室の公式LINEを追加すると、自動で返信が届きます。</p></li>
+      <li><h3>3つのことを送る</h3><p>次の内容をメッセージで送ってください。</p>
+        <div class="msg">・お名前<br>・小倉教室か南山教室か<br>・体験希望、またはご質問</div></li>
+      <li><h3>日時を決めて体験へ</h3><p>空いている枠からご案内します。道具はすべて教室にあるので、手ぶらでお越しください。</p></li>
+    </ol>
+    <div class="acts fade">
+      <a class="btn line" href="https://lin.ee/o1iLRwm" target="_blank" rel="noopener">LINEで体験を申し込む</a>
+      <a class="btn ghost" href="https://www.instagram.com/ikemotoshodou" target="_blank" rel="noopener">Instagramで作品を見る</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="in">
+    <div><h3>池本書道教室</h3><p>主宰 池本沙織（書美院）</p><p>お問い合わせ・体験の申込みは公式LINEから</p></div>
+    <div><h3>小倉教室</h3><p>京都府宇治市小倉町天王</p><p>水・木・土</p><p><a href="https://www.google.com/maps/search/?api=1&query=%E6%B1%A0%E6%9C%AC%E6%9B%B8%E9%81%93%E6%95%99%E5%AE%A4" target="_blank" rel="noopener">Googleマップで見る</a></p></div>
+    <div><h3>南山教室</h3><p>京都府宇治市木幡南山</p><p>金（子ども教室）</p></div>
+  </div>
+  <p class="copy">© 池本書道教室 ／ サンプル制作：株式会社MambaLike</p>
+</footer>
+<div class="sp-cta"><a class="btn line" href="https://lin.ee/o1iLRwm" target="_blank" rel="noopener">LINEで体験を申し込む</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
