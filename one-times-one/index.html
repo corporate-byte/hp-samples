@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>One Times One｜伏見桃山のパーソナルジム（ご提案用サンプル）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1d1a;--paper:#f1f1ec;--sugi:#4d5b2a;--line:#cfd0c6;--sub:#585b52}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;overflow-x:clip}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8}
+h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
+h1,h2,h3{word-break:auto-phrase;text-wrap:pretty;margin:0;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif}
+button{border-radius:4px;transition:all .25s ease}
+button:hover{opacity:.8;transform:translateY(-2px)}
+img{display:block;max-width:100%;height:auto}
+section{padding:100px 6%}
+@media (max-width:768px){section{padding:64px 5%}}
+a{color:inherit}
+.in{max-width:1120px;margin:0 auto}
+.num{font-family:"Barlow Condensed",sans-serif;letter-spacing:.02em}
+.label{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:14px;letter-spacing:.2em;color:var(--sugi);text-transform:uppercase;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:4px;background:var(--sugi);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:all .25s ease;border:1px solid var(--sugi)}
+.btn:hover{opacity:.85;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.ph{background:#d3d4cc;position:relative}
+.ph::after{content:attr(data-l);position:absolute;left:12px;bottom:10px;right:12px;font-size:11px;color:#6d7066;letter-spacing:.05em;line-height:1.5}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}.fade.on{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--sugi);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.fade{opacity:1;transform:none}}
+
+.sample{background:#000;color:#ddd;font-size:12px;padding:8px 5%;line-height:1.6;text-align:center}
+.hd{position:sticky;top:0;z-index:20;background:rgba(241,241,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 6%;max-width:none}
+.logo{text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:26px;letter-spacing:.06em;line-height:1}
+.logo small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--sub);margin-top:4px}
+.nav{display:flex;gap:26px;font-size:14px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .25s}
+.nav a:hover{border-color:var(--ink)}
+.hd .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:520px){.hero .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start}.hero .facts div{padding:14px 14px 0 0;margin-right:14px}.hero .facts div+div{padding-left:14px}.hero .facts b{font-size:26px}.hero .facts span{font-size:11px}.logo{font-size:21px;white-space:nowrap}.logo small{font-size:10px}.hd .btn{min-height:40px;padding:0 12px;font-size:13px;white-space:nowrap}.hd .in{padding:10px 5%}}
+
+/* hero */
+.hero{padding:0;background:var(--ink);color:var(--paper)}
+.hero .in{display:grid;grid-template-columns:1.05fr .95fr;max-width:none;min-height:clamp(560px,82vh,760px)}
+.hero .txt{padding:90px 6% 70px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.hero h1{font-size:clamp(34px,4.6vw,60px);font-weight:900;line-height:1.3}
+.hero h1 span{color:#a9b77d}
+.hero .lead{max-width:30em;color:#c9cbc2;margin:28px 0 0}
+.hero .facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #3a3d36}
+.hero .facts div{padding:18px 28px 0 0;margin-right:28px}
+.hero .facts div+div{border-left:1px solid #3a3d36;padding-left:28px}
+.hero .facts b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:40px;line-height:1;font-weight:600;color:#fff}
+.hero .facts span{font-size:13px;color:#a7aa9f}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ph{min-height:320px;background:#2c2f29}
+.hero .ph::after{color:#8a8d82}
+@media (max-width:900px){.hero .in{grid-template-columns:1fr}.hero .txt{padding:56px 5% 48px}.hero .ph{min-height:0;aspect-ratio:4/3;order:-1}
+.hero .facts div{padding:16px 18px 0 0;margin-right:18px}.hero .facts div+div{padding-left:18px}.hero .facts b{font-size:32px}}
+
+/* policy */
+.policy .in{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.policy h2{font-size:clamp(26px,3vw,38px)}
+.policy .intro{color:var(--sub);margin:22px 0 0}
+.rules{border-top:2px solid var(--ink)}
+.rule{display:grid;grid-template-columns:11em 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.rule h3{font-size:18px}
+.rule p{margin:0;color:#33362f}
+@media (max-width:900px){.policy .in{grid-template-columns:1fr;gap:36px}.rule{grid-template-columns:1fr;gap:6px}}
+
+/* price */
+.price{background:#fff}
+.price .head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+.price h2{font-size:clamp(26px,3vw,38px)}
+.price .head p{margin:0;max-width:30em;color:var(--sub)}
+.ptable{width:100%;border-collapse:collapse}
+.ptable th,.ptable td{padding:20px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.ptable thead th{font-size:13px;font-weight:500;color:var(--sub);border-bottom:2px solid var(--ink)}
+.ptable tbody th{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:600;white-space:nowrap}
+.ptable tbody th small{font-family:"Noto Sans JP";font-size:13px;font-weight:500;margin-left:4px}
+.ptable td.y{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:500;white-space:nowrap}
+.ptable td.y small{font-family:"Noto Sans JP";font-size:12px;color:var(--sub);margin-left:2px}
+.ptable tr.pick{background:#f0f2e6}
+.ptable td.note{font-size:13px;color:var(--sub)}
+.zero{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border:1px solid var(--line)}
+.zero div{padding:24px 26px}
+.zero div+div{border-left:1px solid var(--line)}
+.zero b{display:block;font-size:17px;margin-bottom:4px}
+.zero span{font-size:14px;color:var(--sub)}
+@media (max-width:760px){
+.ptable thead{display:none}.ptable,.ptable tbody,.ptable tr{display:block}
+.ptable tr{display:grid;grid-template-columns:1fr 1fr;padding:18px 0;border-bottom:1px solid var(--line)}
+.ptable tr.pick{padding:18px 12px}
+.ptable th,.ptable td{border:0;padding:4px 0}
+.ptable tbody th{grid-column:1/-1}
+.ptable td.y::before{content:attr(data-h);display:block;font-family:"Noto Sans JP";font-size:12px;color:var(--sub)}
+.ptable td.note{grid-column:1/-1}
+.zero{grid-template-columns:1fr}.zero div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* trial */
+.trial .in{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center}
+.trial h2{font-size:clamp(26px,3vw,38px);margin-bottom:20px}
+.flow{list-style:none;margin:32px 0 0;padding:0;border-left:2px solid var(--sugi)}
+.flow li{padding:0 0 22px 26px;position:relative}
+.flow li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;background:var(--paper);border:2px solid var(--sugi)}
+.flow li:last-child{padding-bottom:0}
+.flow b{display:block}
+.flow span{font-size:14px;color:var(--sub)}
+.trial .ph{aspect-ratio:4/5}
+@media (max-width:900px){.trial .in{grid-template-columns:1fr;gap:40px}.trial .ph{aspect-ratio:4/3}}
+
+/* trainers */
+.trainers{background:var(--ink);color:var(--paper)}
+.trainers h2{font-size:clamp(26px,3vw,38px);margin-bottom:56px}
+.tr{display:grid;grid-template-columns:4fr 7fr;gap:56px;align-items:center}
+.tr+.tr{margin-top:72px}
+.tr.rev{grid-template-columns:7fr 4fr}
+.tr.rev .ph{order:2}
+.tr .ph{aspect-ratio:4/5;background:#2c2f29}
+.tr .ph::after{color:#8a8d82}
+.tr .role{font-size:13px;color:#a9b77d;letter-spacing:.1em;margin:0 0 8px}
+.tr h3{font-size:28px;margin-bottom:18px}
+.tr p{color:#c9cbc2;margin:0 0 12px;max-width:34em}
+.tr .days{display:inline-block;margin-top:8px;font-size:13px;border:1px solid #4a4d45;padding:4px 12px;border-radius:2px}
+@media (max-width:900px){.tr,.tr.rev{grid-template-columns:1fr;gap:28px}.tr.rev .ph{order:0}.tr .ph{aspect-ratio:4/3}}
+
+/* access */
+.access .in{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.access h2{font-size:clamp(26px,3vw,38px);margin-bottom:28px}
+.routes{border-top:2px solid var(--ink)}
+.route{display:grid;grid-template-columns:5.5em 1fr;gap:18px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.route .min{font-family:"Barlow Condensed",sans-serif;font-size:44px;font-weight:600;line-height:1}
+.route .min small{font-size:16px;margin-left:2px}
+.route b{display:block}
+.route span{font-size:14px;color:var(--sub)}
+.info{margin:32px 0 0;display:grid;grid-template-columns:7em 1fr;row-gap:12px;font-size:15px}
+.info dt{color:var(--sub)}
+.info dd{margin:0}
+.map{aspect-ratio:1/1;border:1px solid var(--line);background:#e3e4dc}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:900px){.access .in{grid-template-columns:1fr;gap:40px}.map{aspect-ratio:4/3}}
+
+/* end */
+.end{background:var(--sugi);color:#fff}
+.end .in{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.end h2{font-size:clamp(24px,2.8vw,34px)}
+.end p{margin:12px 0 0;color:#e1e6cf}
+.end .btns{display:flex;gap:12px;flex-wrap:wrap}
+.end .btn{background:#fff;color:var(--sugi);border-color:#fff}
+.end .btn.ghost{background:transparent;color:#fff}
+footer{background:#000;color:#9a9c93;font-size:12px;padding:28px 6%;line-height:1.7}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="sample">このページは、株式会社MambaLikeがOne Times One様へのご提案用に制作したサンプルです。公式サイトではありません。掲載情報は公開情報をもとにしています。</div>
+
+<header class="hd">
+  <div class="in">
+    <a class="logo" href="#top">ONE TIMES ONE<small>パーソナルジム｜伏見桃山</small></a>
+    <nav class="nav" aria-label="ページ内">
+      <a href="#policy">方針</a><a href="#price">料金</a><a href="#trial">無料体験</a><a href="#trainers">トレーナー</a><a href="#access">アクセス</a>
+    </nav>
+    <a class="btn" href="https://onetimesonefushimi.com/472-2/" target="_blank" rel="noopener">無料体験を予約</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="in">
+    <div class="txt">
+      <div>
+        <p class="label" style="color:#a9b77d">Personal Gym / Fushimi-Momoyama</p>
+        <h1>お酒は、<br>やめなくていい。<br><span>40代からの</span><br>パーソナルジム。</h1>
+        <p class="lead">京阪伏見桃山駅から商店街を抜けて徒歩約5分。食事は「制限」ではなく「改善」。運動が久しぶりの方にも、続けられるペースで組み立てます。</p>
+      </div>
+      <div>
+        <div class="facts">
+          <div><b>0<small style="font-size:18px">円</small></b><span>入会金・月会費</span></div>
+          <div><b>30<small style="font-size:18px">分</small></b><span>3,300円から</span></div>
+          <div><b>22:30</b><span>まで営業</span></div>
+        </div>
+        <div class="cta" style="margin-top:32px">
+          <a class="btn" href="https://onetimesonefushimi.com/472-2/" target="_blank" rel="noopener">無料体験を予約する</a>
+          <a class="btn ghost" href="https://liff.line.me/1660744708-WJO22dbD?liff_id=1660744708-WJO22dbD&amp;is=jTG7Xu486f" target="_blank" rel="noopener">LINEで予約</a>
+        </div>
+      </div>
+    </div>
+    <div class="ph" data-l="写真：トレーニング中の様子（トレーナーとお客様、ジムの窓側から）"></div>
+  </div>
+</section>
+
+<section class="policy" id="policy">
+  <div class="in">
+    <div class="fade">
+      <p class="label">Policy</p>
+      <h2>我慢を増やすより、<br>体の使い方を変える。</h2>
+      <p class="intro">「ジムは厳しい食事制限とセット」と思って、一歩が出なかった方へ。One Times Oneでは、いまの生活をできるだけ崩さずに、体が変わる順番で進めます。</p>
+    </div>
+    <div class="rules fade">
+      <div class="rule"><h3>食事は「改善」</h3><p>食べてはいけない物のリストは作りません。普段の食事を聞いたうえで、変えやすいところから一緒に見直します。</p></div>
+      <div class="rule"><h3>お酒も続けてOK</h3><p>お酒は、やめなくて大丈夫です。飲む日があることを前提に、続けられる形を一緒に考えます。</p></div>
+      <div class="rule"><h3>下半身太りには</h3><p>脚だけを鍛えるのではなく、股関節とお尻の使い方、むくみに着目してトレーニングを組みます。</p></div>
+      <div class="rule"><h3>整体の視点も</h3><p>代表は元整体師。トレーニングに、ストレッチやリンパケアも取り入れています。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="in">
+    <div class="head fade">
+      <div><p class="label">Price</p><h2>料金（税込）</h2></div>
+      <p>1回ずつのお支払いと、回数券から選べます。回数券なら1回あたりの料金が下がります。</p>
+    </div>
+    <table class="ptable fade">
+      <thead><tr><th>時間</th><th>1回ずつ</th><th>回数券（1回あたり）</th><th></th></tr></thead>
+      <tbody>
+        <tr><th>30<small>分</small></th><td class="y" data-h="1回ずつ">3,300<small>円</small></td><td class="y" data-h="回数券1回あたり">3,000<small>円</small></td><td class="note">加圧トレーニングは30分のみ</td></tr>
+        <tr class="pick"><th>60<small>分</small></th><td class="y" data-h="1回ずつ">5,500<small>円</small></td><td class="y" data-h="回数券1回あたり">5,000<small>円</small></td><td class="note">10回券 50,000円</td></tr>
+        <tr><th>90<small>分</small></th><td class="y" data-h="1回ずつ">7,700<small>円</small></td><td class="y" data-h="回数券1回あたり">7,000<small>円</small></td><td class="note"></td></tr>
+      </tbody>
+    </table>
+    <div class="zero fade">
+      <div><b>入会金・月会費 0円</b><span>来た回の分だけのお支払いです。</span></div>
+      <div><b>現金・PayPay</b><span>お支払い方法はこの2つです。</span></div>
+      <div><b>キャンセルは当日朝8時まで</b><span>予約の変更・キャンセルはこの時間までにご連絡ください。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="trial" id="trial">
+  <div class="in">
+    <div class="fade">
+      <p class="label">Free Trial</p>
+      <h2>初回体験は無料です。<br>所要時間は約45分。</h2>
+      <p style="color:var(--sub);margin:0">いきなり入会を決める必要はありません。体験のあとに、続けるかどうかをゆっくり考えてください。</p>
+      <ol class="flow">
+        <li><b>予約ページかLINEから申し込み</b><span>ご希望の日時を選んでください。</span></li>
+        <li><b>体験トレーニング（約30分）</b><span>体験全体は約45分。前後で体のお悩みや目標をうかがいます。</span></li>
+        <li><b>続けるかはその場で決めなくてOK</b><span>入会金も月会費もないので、1回ずつでも通えます。</span></li>
+      </ol>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px">
+        <a class="btn" href="https://onetimesonefushimi.com/472-2/" target="_blank" rel="noopener">予約ページへ</a>
+        <a class="btn ghost" href="tel:0756329978">電話 075-632-9978</a>
+      </div>
+    </div>
+    <div class="ph fade" data-l="写真：ジムの室内（マシンとストレッチスペースが分かる引きの1枚）"></div>
+  </div>
+</section>
+
+<section class="trainers" id="trainers">
+  <div class="in">
+    <p class="label" style="color:#a9b77d">Trainers</p>
+    <h2>担当するトレーナー</h2>
+    <div class="tr fade">
+      <div class="ph" data-l="写真：西岡トレーナーの指導風景"></div>
+      <div>
+        <p class="role">代表トレーナー／加圧トレーニング担当</p>
+        <h3>西岡 禎文</h3>
+        <p>整体師として12年以上、延べ1万人以上の体をみてきました。筋肉をつけるだけでなく、ストレッチやリンパケアで体を整えることも大切にしています。</p>
+        <p>加圧トレーニングを希望される方は、西岡が担当します。</p>
+      </div>
+    </div>
+    <div class="tr rev fade">
+      <div class="ph" data-l="写真：生水トレーナーの指導風景"></div>
+      <div>
+        <p class="role">トレーナー</p>
+        <h3>生水 宏尚</h3>
+        <p>西岡とともに、トレーニングを担当しています。生水の担当をご希望の方は、出勤日に合わせてご予約ください。</p>
+        <span class="days">出勤：月曜・木曜</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <div class="in">
+    <div class="fade">
+      <p class="label">Access</p>
+      <h2>3つの駅から歩けます</h2>
+      <div class="routes">
+        <div class="route"><span class="min">5<small>分</small></span><div><b>京阪「伏見桃山」駅</b><span>商店街のアーケードを通って徒歩約5分です。</span></div></div>
+        <div class="route"><span class="min">7<small>分</small></span><div><b>近鉄「桃山御陵前」駅</b><span>徒歩約7分。</span></div></div>
+        <div class="route"><span class="min">10<small>分</small></span><div><b>京阪「中書島」駅</b><span>徒歩約10分。</span></div></div>
+      </div>
+      <dl class="info">
+        <dt>住所</dt><dd>〒612-8053<br>京都市伏見区東大手町759 桃陵ビル3F</dd>
+        <dt>営業時間</dt><dd>9:00〜22:30（最終受付 21:00）</dd>
+        <dt>定休日</dt><dd>不定休</dd>
+        <dt>電話</dt><dd><a href="tel:0756329978">075-632-9978</a></dd>
+        <dt>駐車場</dt><dd>なし（近くのコインパーキングをご利用ください）。店の前に自転車は停められません。</dd>
+      </dl>
+    </div>
+    <div class="map fade">
+      <iframe title="One Times One の地図" loading="lazy" src="https://www.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%BC%8F%E8%A6%8B%E5%8C%BA%E6%9D%B1%E5%A4%A7%E6%89%8B%E7%94%BA759&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="in">
+    <div>
+      <h2>まずは無料体験で、45分だけ。</h2>
+      <p>夜は22:30まで営業。仕事帰りにも寄れます。</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://onetimesonefushimi.com/472-2/" target="_blank" rel="noopener">無料体験を予約</a>
+      <a class="btn ghost" href="https://liff.line.me/1660744708-WJO22dbD?liff_id=1660744708-WJO22dbD&amp;is=jTG7Xu486f" target="_blank" rel="noopener">LINEで予約</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>One Times One（ワンタイムズワン）｜京都市伏見区東大手町759 桃陵ビル3F</span>
+    <span>このページはご提案用のサンプルです（制作：株式会社MambaLike）</span>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
