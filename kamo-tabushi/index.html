@@ -57,24 +57,25 @@
 }
 </script>
 <style>
-:root{--ink:#1c1b19;--paper:#f3f1ea;--mallard:#2c5a52;--shu:#b3432a;--line:#d4d0c4;--mute:#6a675f}
+/* 色：お店の本物の色から（外壁のチャコール、白い看板、内装のグレージュの壁、入口のテントと木の扉の銅色） */
+:root{--ink:#1d1e1f;--paper:#2f3133;--wall:#d3cdc4;--copper:#a9603d;--copperL:#dba07a;--line:rgba(255,255,255,.16);--mute:#a8a49d}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8;background:var(--paper);color:var(--ink);font-size:16px}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8;background:var(--paper);color:#eeece8;font-size:16px}
 h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
 button{border-radius:4px;transition:all .25s ease}
 button:hover{opacity:.8;transform:translateY(-2px)}
 img{display:block;max-width:100%;height:auto}
 section{padding:100px 6%}
 a{color:inherit}
-.notice{background:var(--ink);color:#e9e6dc;font-size:12px;padding:8px 6%;line-height:1.6}
+.notice{background:#1d1e1f;color:#d8d5cf;font-size:12px;padding:8px 6%;line-height:1.6}
 .nb{display:inline-block}
 header nav a.tel{white-space:nowrap}
 .serif{font-family:"Zen Antique",serif;font-weight:400}
-.photo{background:#c9c6bc;display:flex;align-items:flex-end;padding:12px 14px;font-size:12px;color:#3c3a35;aspect-ratio:4/3;width:100%}
+.photo{background:#4b4e52;display:flex;align-items:flex-end;padding:12px 14px;font-size:12px;color:#d6d3cd;aspect-ratio:4/3;width:100%}
 .btn{display:inline-block;text-decoration:none;padding:14px 26px;border-radius:4px;font-weight:700;font-size:15px;transition:all .25s ease}
 .btn:hover{opacity:.85;transform:translateY(-2px)}
-.btn-shu{background:var(--shu);color:#fff}
+.btn-shu{background:var(--copper);color:#fff}
 .btn-line{border:1px solid currentColor}
 
 /* header */
@@ -88,7 +89,7 @@ header nav a.tel{font-weight:700}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:0;padding:0;min-height:560px}
 .hero-txt{padding:80px 6% 70px;display:flex;flex-direction:column;justify-content:center}
 .hero h1{font-size:clamp(34px,4.6vw,58px);margin-bottom:26px}
-.hero h1 span.kick{display:block;font-size:.42em;font-family:"Noto Sans JP",sans-serif;font-weight:500;color:var(--mallard);letter-spacing:.12em;margin-bottom:14px}
+.hero h1 span.kick{display:block;font-size:.42em;font-family:"Noto Sans JP",sans-serif;font-weight:500;color:var(--copperL);letter-spacing:.12em;margin-bottom:14px}
 .lead{font-size:16px;max-width:30em;margin-bottom:34px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
 .hero .photo{aspect-ratio:auto;height:100%;min-height:360px}
@@ -97,30 +98,31 @@ header nav a.tel{font-weight:700}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts div{padding:22px 6%;border-right:1px solid var(--line)}
 .facts div:last-child{border-right:none}
-.facts b{display:block;font-size:24px;font-family:"Zen Antique",serif;font-weight:400;color:var(--mallard)}
+.facts b{display:block;font-size:24px;font-family:"Zen Antique",serif;font-weight:400;color:var(--copperL)}
 .facts span{font-size:13px;color:var(--mute)}
 
 /* day/night */
 .split{display:grid;grid-template-columns:1fr 1fr;padding:0}
 .half{padding:90px 7%}
-.half.noon{background:var(--paper)}
-.half.night{background:var(--ink);color:#ece9df}
-.half .when{font-size:13px;letter-spacing:.2em;color:var(--shu);margin-bottom:10px}
-.half.night .when{color:#d9866f}
+.half.noon{background:var(--wall);color:var(--ink)}
+.half.noon .photo{background:#b5afa5;color:#36383a}
+.half.night{background:#1d1e1f;color:#ece9e4}
+.half .when{font-size:13px;letter-spacing:.2em;color:#8c4c2e;margin-bottom:10px}
+.half.night .when{color:var(--copperL)}
 .half h2{font-size:30px;margin-bottom:18px}
 .half p{margin-bottom:22px;max-width:32em}
 .half .photo{margin-bottom:28px}
-.half.night .photo{background:#3a3833;color:#bdb8aa}
+.half.night .photo{background:#3a3c3f;color:#aaa69f}
 .dish{display:flex;justify-content:space-between;border-bottom:1px dotted currentColor;padding:9px 0;font-size:15px;gap:12px}
 .dish em{font-style:normal;white-space:nowrap}
 
 /* parts */
 .parts h2{font-size:32px;margin-bottom:12px}
-.parts .intro{max-width:36em;margin-bottom:46px;color:#3d3b36}
-.parts-grid{display:grid;grid-template-columns:200px 1fr;border-top:2px solid var(--ink)}
+.parts .intro{max-width:36em;margin-bottom:46px;color:#d2cfc9}
+.parts-grid{display:grid;grid-template-columns:200px 1fr;border-top:2px solid #eeece8}
 .part-row{display:contents}
 .part-row > div{padding:22px 0;border-bottom:1px solid var(--line)}
-.part-name{font-size:26px;color:var(--mallard)}
+.part-name{font-size:26px;color:var(--copperL)}
 .part-name small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--mute);letter-spacing:.08em}
 .part-items{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:center;padding-left:20px!important}
 .part-items span{font-size:15px}
@@ -128,11 +130,12 @@ header nav a.tel{font-weight:700}
 .note{font-size:13px;color:var(--mute);margin-top:18px}
 
 /* dashi */
-.dashi{display:grid;grid-template-columns:1fr 1.2fr;gap:6%;align-items:center;background:#e7e4d9}
+.dashi{display:grid;grid-template-columns:1fr 1.2fr;gap:6%;align-items:center;background:#fff;color:var(--ink)}
+.dashi .photo{background:#cfcac2;color:#3a3c3f}
 .dashi h2{font-size:28px;margin-bottom:20px}
 .dashi ol{list-style:none;counter-reset:none}
-.dashi li{padding:14px 0;border-bottom:1px solid #c9c5b8;display:flex;gap:18px}
-.dashi li b{min-width:7em;color:var(--mallard)}
+.dashi li{padding:14px 0;border-bottom:1px solid #dcd8d1;display:flex;gap:18px}
+.dashi li b{min-width:7em;color:var(--copper)}
 
 /* drinks */
 .drinks{padding-top:80px;padding-bottom:80px}
@@ -147,16 +150,16 @@ table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);vertical-align:top}
 th{width:7.5em;font-weight:500;color:var(--mute)}
 .access-list p{margin-bottom:14px}
-.access-list b{color:var(--mallard)}
+.access-list b{color:var(--copperL)}
 .map-box{margin-top:20px}
 
 /* faq */
-.faq{background:var(--mallard);color:#eef1ec}
+.faq{background:var(--wall);color:var(--ink)}
 .faq h2{font-size:28px;margin-bottom:34px}
 .faq dl{max-width:820px}
 .faq dt{font-weight:700;padding-top:20px}
-.faq dt::before{content:"Q.";font-family:"Zen Antique",serif;margin-right:10px;color:#f0b8a8}
-.faq dd{padding:6px 0 20px 2em;border-bottom:1px solid rgba(255,255,255,.22);font-size:15px}
+.faq dt::before{content:"Q.";font-family:"Zen Antique",serif;margin-right:10px;color:#8c4c2e}
+.faq dd{padding:6px 0 20px 2em;border-bottom:1px solid rgba(0,0,0,.14);font-size:15px}
 
 /* cta */
 .cta{text-align:left;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-top:80px;padding-bottom:80px}
@@ -235,7 +238,7 @@ footer{padding:36px 6%;font-size:12px;color:var(--mute);border-top:1px solid var
     <div class="dish"><span>鴨なんばんそば</span><em>1,540円</em></div>
     <div class="dish"><span>ロースたたき丼</span><em>2,200円</em></div>
     <div class="dish"><span>焼き鳥丼／卵とじ丼</span><em>各1,100円</em></div>
-    <p class="note" style="color:#6a675f">昼の営業は月・水・木・土・日。金曜と火曜はお休みです。</p>
+    <p class="note" style="color:#55524d">昼の営業は月・水・木・土・日。金曜と火曜はお休みです。</p>
   </div>
   <div class="half night fade">
     <p class="when">夜　17:30 – 22:00</p>
