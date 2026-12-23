@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>株式会社茶々｜京都・淀の宇治抹茶製造卸と法人清掃｜明治4年から続くお茶の家の八代目</title>
+<title>株式会社茶々｜京都・淀の宇治抹茶の製造卸と法人清掃（明治四年からのお茶の家・八代目）</title>
 <meta name="description" content="株式会社茶々は京都市伏見区淀の会社です。宇治茶・宇治抹茶の製造と卸販売、宇治田原を中心とした茶園管理、飲食店・マンション・オフィス・病院などの法人向け清掃を行っています。代表は明治4年から淀でお茶に携わる家の八代目。">
 <link rel="canonical" href="https://corporate-byte.github.io/hp-samples/chacha/">
-<meta property="og:title" content="株式会社茶々｜京都・淀の宇治抹茶製造卸と法人清掃">
+<meta property="og:title" content="株式会社茶々｜京都・淀の宇治抹茶の製造卸と法人清掃">
 <meta property="og:description" content="明治4年から淀でお茶に携わる家の八代目が営む、宇治抹茶の製造卸と法人向け清掃の会社です。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://corporate-byte.github.io/hp-samples/chacha/">
 <meta property="og:locale" content="ja_JP">
-<!-- 本番公開時は robots の noindex を外し、canonical / og:url を chacha-k.com の各ページにする。ページは今のサイトと同じく /tea/ /cleaning/ /company/ /contact/ に分ける -->
+<!-- 本番公開時：robots の noindex を外し、canonical / og:url を chacha-k.com にする。ページは /tea/ /cleaning/ /company/ /contact/ に分ける -->
 <script type="application/ld+json">
 {
  "@context":"https://schema.org",
@@ -50,268 +50,225 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* 色：ロゴの2色（深い緑・若葉の緑）を、そのまま主役に使う。地は真っ白。 */
-:root{--ink:#111a15;--green:#175137;--leaf:#33a26b;--leaf-d:#23824f;--line:#dde3df;--pale:#f0f4f1;--mute:#5a6660}
+/* 色：ロゴの2色（深い緑・若葉の緑）だけ。地は白。飾りの動き・角丸・矢印ボタン・英字見出しは使わない */
+:root{--ink:#141a16;--green:#175137;--leaf:#33a26b;--line:#d5dcd8;--pale:#eef2ef;--mute:#5b6660}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
 body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;line-height:1.8;color:var(--ink);background:#fff;font-size:16px}
 h1,h2,h3{letter-spacing:.01em;line-height:1.35;font-weight:700}
 button{border-radius:4px;transition:all .25s ease}
 button:hover{opacity:.8;transform:translateY(-2px)}
 img{display:block;max-width:100%;height:auto}
 section{padding:100px 6%}
-a{color:inherit}
-.serif{font-family:"Noto Serif JP",serif}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--green)}
 .nb{display:inline-block}
-.notice{background:var(--ink);color:#d9e0dc;font-size:12px;padding:8px 6%;line-height:1.6}
-.photo{background:#cfd6d2;display:flex;align-items:flex-end;padding:12px 14px;font-size:12px;color:#3a4540;aspect-ratio:4/3;width:100%}
-.photo.dk{background:#2a5a43;color:#c9dccf}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:14px 24px;border-radius:4px;font-weight:700;font-size:15px;transition:all .25s ease;border:1px solid transparent}
-.btn:hover{opacity:.86;transform:translateY(-2px)}
-.btn-g{background:var(--green);color:#fff}
-.btn-l{background:var(--leaf);color:#fff}
-.btn-o{border-color:currentColor}
-.arrow::after{content:"→";font-weight:400}
+.notice{background:var(--ink);color:#d3dbd6;font-size:12px;padding:8px 6%;line-height:1.6}
+.ph{background:#d3d9d5;color:#3d4843;font-size:12px;line-height:1.6;padding:12px 14px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.ph b{font-weight:700}
+.ph span{color:#5d6863}
+.link{font-weight:700;text-decoration:underline;text-decoration-color:var(--leaf);text-decoration-thickness:2px}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 6%}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 6%;border-bottom:1px solid var(--ink);position:relative}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:34px;height:30px}
-.brand b{font-size:18px;letter-spacing:.08em}
-header nav{display:flex;align-items:center;gap:26px;font-size:14px}
-header nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
-header nav a.on{border-color:var(--leaf)}
-header nav a.tel{font-weight:700;white-space:nowrap}
-header nav .btn{padding:10px 18px;font-size:14px;border-bottom:none}
-.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 12px;font-size:13px;color:var(--ink)}
+.brand svg{width:32px;height:28px}
+.brand b{font-size:17px;letter-spacing:.1em}
+header nav{display:flex;gap:28px;font-size:14px;align-items:center}
+header nav a{text-decoration:none}
+header nav a.on{text-decoration:underline;text-decoration-color:var(--leaf);text-decoration-thickness:2px}
+header nav .tel{font-weight:700;white-space:nowrap}
+.menu-btn{display:none;background:none;border:1px solid var(--ink);padding:7px 12px;font:inherit;font-size:13px;color:var(--ink)}
+.page{display:none}.page.on{display:block}
 
-/* pages */
-.page{display:none}
-.page.on{display:block}
+/* ===== top ===== */
+.hero{display:grid;grid-template-columns:1fr auto;gap:6%;padding-top:72px;padding-bottom:72px;border-bottom:1px solid var(--line)}
+.hero .addr{font-size:13px;color:var(--mute);letter-spacing:.12em;margin-bottom:40px}
+.hero .intro{font-size:clamp(19px,1.9vw,23px);line-height:1.95;max-width:24em;font-weight:500}
+.hero .intro b{font-weight:700;color:var(--green)}
+.hero .sub{margin-top:28px;max-width:34em;color:var(--mute)}
+.vq{writing-mode:vertical-rl;font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(30px,3.6vw,50px);line-height:1.6;letter-spacing:.12em;height:min(560px,70vh)}
+.vq em{font-style:normal;color:var(--green)}
+.vq small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:500;letter-spacing:.2em;color:var(--mute);margin-top:1.4em;margin-right:1.6em}
 
-/* ---------- top ---------- */
-.hero{display:grid;grid-template-columns:1.05fr 1fr;padding:0;min-height:calc(100vh - 130px)}
-.hero-txt{padding:90px 6% 70px;display:flex;flex-direction:column;justify-content:space-between;gap:48px;position:relative}
-.since{display:flex;align-items:baseline;gap:14px;color:var(--leaf-d);font-weight:700;font-size:14px;letter-spacing:.14em}
-.since b{font-family:"Noto Serif JP",serif;font-size:15px;color:var(--ink);letter-spacing:.06em;font-weight:500}
-.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(38px,5.2vw,74px);line-height:1.22;letter-spacing:.02em}
-.hero h1 em{font-style:normal;color:var(--green)}
-.def{max-width:31em;font-size:16px}
-.def strong{font-weight:700}
-.hero-side{display:grid;grid-template-rows:1fr auto}
-.hero-side .photo{aspect-ratio:auto;height:100%;min-height:340px}
-.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);background:var(--green);color:#fff}
-.hero-facts div{padding:20px 22px;border-right:1px solid rgba(255,255,255,.18)}
-.hero-facts div:last-child{border-right:none}
-.hero-facts b{display:block;font-family:"Noto Serif JP",serif;font-size:26px;line-height:1.3}
-.hero-facts span{font-size:12px;color:#b9d6c4}
+.gen{padding-top:64px;padding-bottom:70px}
+.gen h2,.index h2,.letter h2,.qa h2,.meishi h2{font-family:"Noto Serif JP",serif;font-size:22px}
+.gen h2{margin-bottom:26px}
+.gen-row{display:grid;grid-template-columns:repeat(8,1fr);border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+.gen-row div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 12px 18px;min-height:150px;display:flex;flex-direction:column;gap:8px}
+.gen-row .n{font-family:"Noto Serif JP",serif;font-size:26px;font-weight:700;line-height:1}
+.gen-row .n small{font-size:13px;margin-left:2px}
+.gen-row p{font-size:12.5px;line-height:1.65;color:var(--mute)}
+.gen-row .first p{color:var(--ink)}
+.gen-row .last{background:var(--green);color:#fff}
+.gen-row .last p{color:#d6eadc}
+.gen-note{font-size:13px;color:var(--mute);margin-top:14px}
 
-/* two doors */
-.doors{display:grid;grid-template-columns:1fr 1fr;padding:0}
-.door{padding:80px 7% 70px;text-decoration:none;display:flex;flex-direction:column;gap:22px;transition:background .25s ease}
-.door.tea{background:var(--green);color:#fff}
-.door.tea:hover{background:#13452f}
-.door.clean{background:var(--pale)}
-.door.clean:hover{background:#e6ede8}
-.door .who{font-size:13px;letter-spacing:.12em;font-weight:700}
-.door.tea .who{color:#8fd1ac}
-.door.clean .who{color:var(--leaf-d)}
-.door h2{font-family:"Noto Serif JP",serif;font-size:clamp(28px,3vw,40px)}
-.door p{max-width:30em}
-.door ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;font-size:14px}
-.door li{padding:9px 0;border-bottom:1px solid rgba(17,26,21,.14)}
-.door.tea li{border-color:rgba(255,255,255,.2)}
-.door .go{margin-top:auto;font-weight:700;display:flex;align-items:center;gap:12px}
-.door .go::after{content:"";width:44px;height:1px;background:currentColor;transition:width .25s ease}
-.door:hover .go::after{width:72px}
+.index{padding-top:40px}
+.index h2{margin-bottom:14px}
+.idx a{display:grid;grid-template-columns:1fr 15em;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.idx a:first-child{border-top:2px solid var(--ink)}
+.idx a:hover{background:var(--pale);color:inherit}
+.idx b{display:block;font-size:clamp(20px,2.2vw,26px);font-family:"Noto Serif JP",serif}
+.idx span{font-size:14px;color:var(--mute)}
+.idx i{font-style:normal;font-weight:700;font-size:14px;text-decoration:underline;text-decoration-color:var(--leaf);text-decoration-thickness:2px;text-underline-offset:.3em;justify-self:end}
 
-/* story / timeline */
-.story{display:grid;grid-template-columns:320px 1fr;gap:8%}
-.story h2{font-family:"Noto Serif JP",serif;font-size:32px;margin-bottom:18px}
-.story .lead{color:var(--mute)}
-.tl{list-style:none;border-left:2px solid var(--green)}
-.tl li{position:relative;padding:0 0 38px 34px}
-.tl li:last-child{padding-bottom:0}
-.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;background:#fff;border:2px solid var(--green)}
-.tl li.now::before{background:var(--leaf);border-color:var(--leaf)}
-.tl .yr{font-family:"Noto Serif JP",serif;font-weight:700;font-size:22px;color:var(--green)}
-.tl .yr small{font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:500;color:var(--mute);margin-left:10px}
-.tl p{max-width:34em;margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two>div{padding:72px 6% 64px;display:grid;grid-template-columns:auto 1fr;gap:28px}
+.two>div+div{border-left:1px solid var(--line)}
+.two .k{writing-mode:vertical-rl;font-family:"Noto Serif JP",serif;font-size:44px;font-weight:700;line-height:1;color:var(--green);letter-spacing:.2em}
+.two h3{font-size:19px;margin-bottom:10px}
+.two p{margin-bottom:18px}
+.two ul{list-style:none;font-size:14px;columns:2;column-gap:20px;margin-bottom:22px}
+.two li{padding:5px 0;border-bottom:1px dotted #b9c3bd;break-inside:avoid}
 
-/* quote */
-.quote{background:var(--ink);color:#e8eeea;display:grid;grid-template-columns:1fr 1.5fr;gap:7%;align-items:center}
-.quote .photo{background:#2b3430;color:#9aa8a1;aspect-ratio:3/4;max-width:360px}
-.quote blockquote{font-family:"Noto Serif JP",serif;font-size:clamp(22px,2.4vw,30px);line-height:1.7;font-weight:500}
-.quote blockquote::before{content:"";display:block;width:48px;height:3px;background:var(--leaf);margin-bottom:28px}
-.quote cite{display:block;font-style:normal;margin:26px 0 30px;font-size:14px;color:#a9b7b0}
-.quote .btn{color:#fff}
+.letter{display:grid;grid-template-columns:260px 1fr;gap:7%}
+.letter .who{font-size:13px;color:var(--mute);margin-top:8px}
+.letter .body{max-width:36em;font-family:"Noto Serif JP",serif;font-size:17px;line-height:2.1}
+.letter .body p+p{margin-top:1.2em}
+.letter .more{margin-top:28px;font-family:"Noto Sans JP",sans-serif;font-size:15px}
 
-/* faq */
-.faq{display:grid;grid-template-columns:320px 1fr;gap:8%;align-items:start}
-.faq h2{font-family:"Noto Serif JP",serif;font-size:30px;margin-bottom:12px}
-.faq .lead{color:var(--mute);font-size:14px}
-.qa{border-top:2px solid var(--ink)}
-.qa details{border-bottom:1px solid var(--line)}
-.qa summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:700;position:relative}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"＋";position:absolute;right:4px;top:19px;color:var(--leaf-d);font-weight:400}
-.qa details[open] summary::after{content:"－"}
-.qa details p{padding:0 0 22px;max-width:42em}
+.qa{background:var(--pale)}
+.qa h2{margin-bottom:34px}
+.qa-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.qa dl{border-top:1px solid #c3ccc7;padding:20px 0 26px}
+.qa dt{font-weight:700;margin-bottom:8px}
+.qa dt::before{content:"問";font-family:"Noto Serif JP",serif;color:var(--green);margin-right:10px}
+.qa dd{font-size:15px;padding-left:1.9em}
 
-/* contact strip */
-.cstrip{background:var(--leaf);color:#fff;display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center;padding-top:80px;padding-bottom:80px}
-.cstrip h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,2.8vw,36px);margin-bottom:12px}
-.cstrip .tel{font-family:"Noto Serif JP",serif;font-size:34px;font-weight:700;text-decoration:none;display:block;line-height:1.3}
-.cstrip .tel small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:500;color:#dff3e7}
-.cstrip .acts{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.cstrip .btn{background:#fff;color:var(--green)}
+.meishi{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:end}
+.meishi h2{margin-bottom:12px}
+.card{border:1px solid var(--ink);padding:34px 36px;display:grid;gap:4px;align-content:start}
+.card .co{font-family:"Noto Serif JP",serif;font-size:22px;font-weight:700;margin-bottom:10px;color:var(--ink)}
+.card .tel{font-family:"Noto Serif JP",serif;font-size:32px;font-weight:700;text-decoration:none;color:var(--green);line-height:1.3;margin-top:10px}
+.card span{font-size:14px;color:var(--mute)}
 
-/* ---------- inner page head ---------- */
-.phead{display:grid;grid-template-columns:1fr 1fr;padding:0;border-bottom:1px solid var(--line)}
-.phead .t{padding:80px 6% 60px;min-width:0}
-.phead>*{min-width:0}
-.crumb{font-size:12px;color:var(--mute);margin-bottom:26px}
-.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
-.phead h1{font-family:"Noto Serif JP",serif;font-size:clamp(32px,4vw,52px);margin-bottom:22px}
-.phead p{max-width:30em}
-.phead .photo{aspect-ratio:auto;height:100%;min-height:300px}
-.phead.g{background:var(--green);color:#fff;border-bottom:none}
-.phead.g .crumb{color:#a9cfb9}
-.phead.g .crumb a{border-color:rgba(255,255,255,.3)}
+/* ===== inner pages ===== */
+.ptitle{padding-top:64px;padding-bottom:56px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:end}
+.crumb{font-size:12px;color:var(--mute);margin-bottom:20px}
+.ptitle h1{font-family:"Noto Serif JP",serif;font-size:clamp(30px,3.6vw,46px)}
+.ptitle p{max-width:30em}
+.wide{padding:0}
+.wide .ph{aspect-ratio:21/8;min-height:220px}
+.memo-wrap>*,.ba>*,.cwrap>*,.msg>*{min-width:0}
+.h2s{font-family:"Noto Serif JP",serif;font-size:26px;margin-bottom:14px}
+.lead{max-width:36em;color:var(--mute);margin-bottom:40px}
 
-/* tea: year */
-.year h2,.uses h2,.svc h2,.fac h2,.ask h2,.prof h2,.msg h2{font-family:"Noto Serif JP",serif;font-size:30px;margin-bottom:14px}
-.year .lead{max-width:36em;color:var(--mute);margin-bottom:50px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--green)}
-.steps div{padding:24px 22px 8px 0;margin-right:22px;border-right:1px solid var(--line)}
-.steps div:last-child{border-right:none;margin-right:0}
-.steps i{font-style:normal;font-size:12px;color:var(--leaf-d);font-weight:700;letter-spacing:.1em}
-.steps b{display:block;font-family:"Noto Serif JP",serif;font-size:24px;margin:6px 0 8px}
-.steps p{font-size:14px;color:var(--mute)}
-.year .photo{margin-top:56px;aspect-ratio:21/8}
+.koutei{width:100%;border-collapse:collapse}
+.koutei th,.koutei td{text-align:left;vertical-align:top;padding:22px 0;border-bottom:1px solid var(--line)}
+.koutei tr:first-child th,.koutei tr:first-child td{border-top:2px solid var(--ink)}
+.koutei th{width:5em;font-family:"Noto Serif JP",serif;font-size:14px;color:var(--mute);font-weight:500;padding-top:28px}
+.koutei td.w{width:9em;font-family:"Noto Serif JP",serif;font-size:24px;font-weight:700}
 
 .uses{background:var(--pale)}
-.uses .lead{max-width:36em;margin-bottom:40px}
-.usecols{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--line)}
-.usecols>div{padding:36px 34px}
-.usecols>div+div{border-left:1px solid var(--line)}
-.usecols h3{font-family:"Noto Serif JP",serif;font-size:22px;margin-bottom:10px}
-.usecols .for{font-size:13px;color:var(--leaf-d);font-weight:700;margin-bottom:10px}
-.usecols p{font-size:15px}
-.spec{width:100%;border-collapse:collapse;margin-top:44px;font-size:15px}
-.spec th,.spec td{text-align:left;padding:15px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.spec th{width:9em;color:var(--mute);font-weight:500}
+.uses-grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-bottom:46px}
+.uses-grid h3{font-family:"Noto Serif JP",serif;font-size:22px;margin:4px 0 10px}
+.uses-grid .for{font-size:13px;color:var(--green);font-weight:700}
+.spec{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+.spec th,.spec td{text-align:left;padding:15px 18px;border:1px solid var(--line);vertical-align:top}
+.spec th{width:8em;color:var(--mute);font-weight:500;white-space:nowrap}
 
-.ask{display:grid;grid-template-columns:1fr 1.3fr;gap:8%;align-items:start}
-.ask ol{list-style:none;counter-reset:n;border-top:1px solid var(--line)}
-.ask li{counter-increment:n;padding:16px 0 16px 46px;border-bottom:1px solid var(--line);position:relative}
-.ask li::before{content:counter(n);position:absolute;left:0;top:14px;font-family:"Noto Serif JP",serif;font-size:20px;color:var(--leaf-d);font-weight:700}
-.ask li b{display:block}
-.ask li span{font-size:14px;color:var(--mute)}
-.ask .note{font-size:13px;color:var(--mute);margin-top:18px}
+.memo-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:7%;align-items:start}
+.memo{border-left:4px solid var(--leaf);background:var(--pale);padding:28px 30px;font-family:"Noto Serif JP",serif;line-height:2}
+.memo small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--mute);margin-bottom:10px;letter-spacing:.08em}
 
-/* cleaning */
-.svc .lead{max-width:38em;color:var(--mute);margin-bottom:44px}
-.svc-list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;border-top:2px solid var(--ink)}
-.svc-list div{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.svc-list b{font-size:17px}
-.svc-list span{font-size:14px;color:var(--mute)}
-.span-badge{display:inline-block;margin-top:34px;padding:14px 20px;border-left:4px solid var(--leaf);background:var(--pale);font-size:15px}
+.menu{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;border-top:2px solid var(--ink)}
+.menu div{display:grid;grid-template-columns:10.5em 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.menu b{font-size:16px}
+.menu span{font-size:14px;color:var(--mute)}
+.spot{margin-top:30px;font-family:"Noto Serif JP",serif;font-size:20px}
+.spot b{color:var(--green)}
 
-.fac{background:var(--green);color:#fff;display:grid;grid-template-columns:1fr 1.4fr;gap:8%;align-items:center}
-.fac p{color:#c3dccd}
-.fac-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.25);border-left:1px solid rgba(255,255,255,.25)}
-.fac-grid div{padding:24px 18px;border-right:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25);font-family:"Noto Serif JP",serif;font-size:19px}
-.fac-grid small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:#9cc7b0;margin-bottom:4px}
+.where{background:var(--green);color:#fff}
+.where h2{font-family:"Noto Serif JP",serif;font-size:20px;margin-bottom:22px;color:#cde6d6}
+.where p.big{font-family:"Noto Serif JP",serif;font-size:clamp(24px,3vw,38px);line-height:1.7;font-weight:500}
+.where p.big span{white-space:nowrap}
+.where p.sm{margin-top:22px;color:#cde6d6;font-size:15px}
 
-/* company */
-.msg{display:grid;grid-template-columns:300px 1fr;gap:8%}
-.msg .side .photo{aspect-ratio:3/4;margin-top:24px}
-.msg .side .name{margin-top:14px;font-size:14px}
-.msg .side .name b{display:block;font-family:"Noto Serif JP",serif;font-size:20px}
-.msg .body p{margin-bottom:1.4em;max-width:38em}
-.msg .body p.big{font-family:"Noto Serif JP",serif;font-size:22px;line-height:1.75;color:var(--green);font-weight:500}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:22px}
+.ba .ph{aspect-ratio:4/3}
+
+.sheet{border:1px solid var(--ink);padding:30px 32px}
+.sheet h3{font-size:15px;margin-bottom:12px;letter-spacing:.06em}
+.sheet ul{list-style:none}
+.sheet li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:12px 0;border-bottom:1px dashed #b9c3bd}
+.sheet li::before{content:"";width:16px;height:16px;border:1.5px solid var(--ink);margin-top:5px}
+.sheet li span{display:block;font-size:13px;color:var(--mute)}
+
+.msg{display:grid;grid-template-columns:300px 1fr;gap:7%}
+.msg .ph{aspect-ratio:3/4}
+.msg .name{margin-top:14px;font-size:14px;color:var(--mute)}
+.msg .name b{display:block;font-family:"Noto Serif JP",serif;font-size:20px;color:var(--ink)}
+.msg .body{max-width:37em;font-family:"Noto Serif JP",serif;font-size:17px;line-height:2.1}
+.msg .body p+p{margin-top:1.3em}
+.msg .body p:first-child{font-size:20px;font-weight:700;color:var(--green);line-height:1.9}
 .prof{background:var(--pale)}
-.prof-wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:6%;align-items:start}
-.prof table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
-.prof th,.prof td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+.prof table{width:100%;max-width:820px;border-collapse:collapse;background:#fff;font-size:15px}
+.prof th,.prof td{text-align:left;padding:16px 20px;border:1px solid var(--line);vertical-align:top}
 .prof th{width:8em;color:var(--mute);font-weight:500;white-space:nowrap}
-.mapbox{background:#fff;border:1px solid var(--line);padding:26px}
-.mapbox b{display:block;margin-bottom:6px}
-.mapbox p{font-size:14px;color:var(--mute);margin-bottom:18px}
 
-/* contact page */
 .cwrap{display:grid;grid-template-columns:1fr 1.4fr;gap:8%;align-items:start}
-.cwrap h2{font-family:"Noto Serif JP",serif;font-size:26px;margin-bottom:14px}
-.telbox{border-top:2px solid var(--ink);padding-top:22px}
-.telbox a{font-family:"Noto Serif JP",serif;font-size:36px;font-weight:700;text-decoration:none;color:var(--green)}
-.telbox p{font-size:14px;color:var(--mute);margin-top:8px}
 form{display:grid;gap:20px}
+form h2{font-family:"Noto Serif JP",serif;font-size:22px}
 label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
 label em{font-style:normal;color:#b3261e;font-size:12px;margin-left:6px}
-.kinds{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
-.kinds label{margin:0;padding:12px 8px;text-align:center;font-weight:500;cursor:pointer;border-right:1px solid var(--line)}
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ink)}
+.kinds label{margin:0;padding:12px 6px;text-align:center;font-weight:500;cursor:pointer;border-right:1px solid var(--ink)}
 .kinds label:last-child{border-right:none}
 .kinds input{position:absolute;opacity:0}
-.kinds label:has(input:checked){background:var(--green);color:#fff}
-input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #c5cdc8;border-radius:4px;background:#fff}
-textarea{min-height:150px}
+.kinds label:has(input:checked){background:var(--ink);color:#fff}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #aeb8b2;border-radius:4px;background:#fff}
+textarea{min-height:160px}
 .hint{font-size:13px;color:var(--mute);margin-top:6px}
-form .btn{justify-self:start;border:none;cursor:pointer;font-family:inherit}
-.formnote{font-size:12px;color:var(--mute)}
+.send{justify-self:start;background:var(--green);color:#fff;border:none;padding:14px 34px;font:inherit;font-weight:700;cursor:pointer}
 
-footer{background:var(--ink);color:#b9c5bf;padding:56px 6% 40px;font-size:13px}
-.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6%;margin-bottom:40px}
-footer .brand{color:#fff;margin-bottom:14px}
-footer a{text-decoration:none}
-footer ul{list-style:none;display:grid;gap:6px}
-footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:#7f8d86}
-
-.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-.fade.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+footer{border-top:1px solid var(--ink);padding:40px 6% 34px;font-size:13px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer nav a{text-decoration:none}
+footer p{color:var(--mute)}
 
 @media (max-width:960px){
-  header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);padding:6px 6% 18px}
+  header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--ink);padding:4px 6% 14px;z-index:30}
   header nav.open{display:flex}
   header nav a{padding:13px 0;border-bottom:1px solid var(--line)}
-  header nav a.on{border-color:var(--line);color:var(--leaf-d)}
-  header nav .btn{margin-top:12px;justify-content:center}
   .menu-btn{display:block}
-  .hero,.doors,.phead,.story,.faq,.cstrip,.quote,.ask,.fac,.msg,.prof-wrap,.cwrap{grid-template-columns:1fr}
-  .hero{min-height:0}
-  .hero-txt{padding:60px 6% 50px;gap:30px}
-  .hero-side .photo{min-height:240px;aspect-ratio:4/3}
-  .story,.faq,.ask,.msg,.cwrap{gap:40px}
-  .quote{gap:36px}
-  .quote .photo{max-width:none;aspect-ratio:4/3}
-  .phead .photo{min-height:220px;aspect-ratio:16/9}
-  .steps{grid-template-columns:1fr 1fr}
-  .steps div{margin-right:0;padding-right:16px;border-right:none;border-bottom:1px solid var(--line)}
-  .steps div:nth-child(odd){border-right:1px solid var(--line);margin-right:16px}
-  .usecols,.svc-list{grid-template-columns:1fr}
-  .usecols>div+div{border-left:none;border-top:1px solid var(--line)}
-  .fgrid{grid-template-columns:1fr;gap:28px}
+  .gen-row{grid-template-columns:repeat(4,1fr)}
+  .two,.letter,.qa-grid,.meishi,.ptitle,.uses-grid,.memo-wrap,.msg,.cwrap,.menu{grid-template-columns:1fr}
+  .two>div+div{border-left:none;border-top:1px solid var(--line)}
+  .letter,.msg,.memo-wrap,.cwrap,.meishi,.ptitle,.uses-grid{gap:36px}
+  .msg .ph{max-width:320px}
 }
 @media (max-width:768px){
   section{padding:64px 5%}
-  .hero-txt,.door,.phead .t{padding-left:5%;padding-right:5%}
-  .hero-facts div{padding:16px 12px}
-  .hero-facts b{font-size:20px}
-  .door ul{grid-template-columns:1fr}
-  .svc-list div{grid-template-columns:1fr;gap:2px}
-  .fac-grid{grid-template-columns:1fr 1fr}
+  header{padding:14px 5%}
+  .hero{grid-template-columns:1fr;padding-top:44px;gap:36px}
+  .wide .ph{aspect-ratio:4/3;min-height:0}
+  .vq{font-size:30px;justify-self:end;order:-1;height:330px}
+  .hero .addr{margin-bottom:20px}
+  .gen-row{grid-template-columns:1fr 1fr}
+  .gen-row div{min-height:0}
+  .gen-row .mid{display:none}
+  .idx a{grid-template-columns:1fr;gap:8px}
+  .idx i{justify-self:start}
+  .two>div{padding:56px 5% 48px;gap:18px}
+  .two .k{font-size:34px}
+  .two ul{columns:1}
+  .menu div{grid-template-columns:1fr;gap:2px}
+  .koutei td.w{width:5.5em;font-size:19px}
+  .koutei th{width:3.6em}
   .kinds{grid-template-columns:1fr 1fr}
   .kinds label:nth-child(2){border-right:none}
-  .kinds label:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .prof th,.prof td{padding:14px 12px}
-  .telbox a,.cstrip .tel{font-size:28px}
+  .kinds label:nth-child(-n+2){border-bottom:1px solid var(--ink)}
+  .card{padding:26px 22px}
+  .card .tel{font-size:27px}
+  .spec th,.spec td,.prof th,.prof td{padding:12px}
+  footer{grid-template-columns:1fr}
 }
+@media (min-width:769px){.gen-row .dots{display:none}}
 </style>
 </head>
 <body>
 
-<div class="notice">このページは、株式会社MambaLikeが株式会社茶々様へのご提案用に制作したサンプルです。公式サイトではありません。掲載情報は現在の公式サイト（chacha-k.com）の内容をもとにしています。写真はすべて、実際の写真に差し替える前提の枠です。</div>
+<div class="notice">このページは、株式会社MambaLikeが株式会社茶々様へのご提案用に制作したサンプルです。公式サイトではありません。内容は現在の公式サイト（chacha-k.com）に書かれていることだけで作っています。灰色の枠は、実際の写真に差し替える場所です。</div>
 
 <header>
   <a class="brand" href="#top" aria-label="株式会社茶々 トップへ">
@@ -332,8 +289,8 @@ footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:
     <a href="#tea" data-nav="tea">製茶事業</a>
     <a href="#cleaning" data-nav="cleaning">清掃業</a>
     <a href="#company" data-nav="company">会社概要</a>
+    <a href="#contact" data-nav="contact">お問い合わせ</a>
     <a class="tel" href="tel:0756311452">075-631-1452</a>
-    <a class="btn btn-g" href="#contact" data-nav="contact">お問い合わせ</a>
   </nav>
 </header>
 
@@ -341,147 +298,158 @@ footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:
 <!-- ===================== トップ ===================== -->
 <div class="page" id="p-top">
   <section class="hero">
-    <div class="hero-txt">
-      <p class="since">京都・淀 <b>明治4年から、お茶の家の八代目</b></p>
-      <h1><span class="nb">お茶を、</span><span class="nb">つくる。</span><br><span class="nb">場所を、</span><span class="nb"><em>きれいにする。</em></span></h1>
-      <p class="def"><strong>株式会社茶々は、京都市伏見区淀を拠点に、宇治茶・宇治抹茶の製造卸と茶園管理、そして法人向けの清掃を行う会社です。</strong>代表の家は明治4年から淀でお茶に携わってきました。茶畑で一年かけて品質を整える仕事と、毎日の手入れで場所を保つ仕事。ふたつとも、手間を惜しまないことでしか良くならない仕事です。</p>
+    <div>
+      <p class="addr">京都市伏見区淀木津町</p>
+      <p class="intro">株式会社茶々は、京都・淀の会社です。<b>宇治茶・宇治抹茶をつくって卸す仕事</b>と、飲食店やマンション、オフィスなどの<b>清掃の仕事</b>をしています。</p>
+      <p class="sub">代表の家は、明治四年（1871年）から淀でお茶に携わってきました。代表はその八代目です。一度お茶の商いを離れて清掃業を立ち上げ、もう一度お茶の仕事に戻ってきました。いまは宇治田原を中心に茶畑の管理もしています。</p>
     </div>
-    <div class="hero-side">
-      <div class="photo dk">写真：宇治田原で管理している茶園（代表か社員が写ったもの）</div>
-      <div class="hero-facts">
-        <div><b>1871年</b><span>淀でお茶の仕事が始まる</span></div>
-        <div><b>八代目</b><span>代表・小山なつみ</span></div>
-        <div><b>2事業</b><span>製茶／法人清掃</span></div>
+    <h1 class="vq">「この歴史を、<br><em>自分の代で</em><br>終わらせたくない」<small>八代目　小山なつみ</small></h1>
+  </section>
+
+  <section class="gen">
+    <h2>淀のお茶の家、八代</h2>
+    <div class="gen-row">
+      <div class="first"><span class="n">一<small>代目</small></span><p>明治四年（1871年）、淀でお茶の仕事を始める。</p></div>
+      <div class="mid"><span class="n">二<small>代目</small></span></div>
+      <div class="mid"><span class="n">三<small>代目</small></span></div>
+      <div class="mid"><span class="n">四<small>代目</small></span></div>
+      <div class="mid"><span class="n">五<small>代目</small></span></div>
+      <div class="mid"><span class="n">六<small>代目</small></span></div>
+      <div class="mid"><span class="n">七<small>代目</small></span><p>代々、お茶の仕事を受け継ぐ。</p></div>
+      <div class="dots"><span class="n">⋮</span><p>二代目から七代目まで、代々受け継ぐ。</p></div>
+      <div class="last"><span class="n">八<small>代目</small></span><p>清掃業を立ち上げたのち、お茶の仕事を再開。2025年12月、株式会社茶々を設立。</p></div>
+    </div>
+    <p class="gen-note">各代のお名前や出来事を教えていただければ、空いている欄に入れられます。</p>
+  </section>
+
+  <section class="index">
+    <h2>ご用件はどちらですか</h2>
+    <div class="idx">
+      <a href="#tea"><div><b>宇治抹茶・宇治茶を仕入れたい</b><span>お茶屋さん、菓子・食品メーカー、茶関連の事業者さま</span></div><i>製茶事業のページへ</i></a>
+      <a href="#cleaning"><div><b>お店や建物の清掃を頼みたい</b><span>飲食店、マンション、オフィスビル、商業施設、病院・医療施設など</span></div><i>清掃業のページへ</i></a>
+      <a href="#contact" data-kind="採用"><div><b>茶々で働きたい</b><span>製茶・清掃の仕事についてのお問い合わせ</span></div><i>採用のお問い合わせへ</i></a>
+    </div>
+  </section>
+
+  <section class="two" aria-label="ふたつの事業">
+    <div>
+      <span class="k">製茶</span>
+      <div>
+        <h3>茶園から、卸まで。</h3>
+        <p>京都・宇治を中心とした茶園のお茶を、用途に合わせた品質基準で仕上げます。飲用か、菓子や食品の原料かで、求められる色・香り・味わいは変わります。</p>
+        <ul><li>宇治茶・宇治抹茶の製造</li><li>卸販売</li><li>茶園管理</li><li>農業支援</li></ul>
+        <a class="link" href="#tea">製茶事業について</a>
+      </div>
+    </div>
+    <div>
+      <span class="k">清掃</span>
+      <div>
+        <h3>施設の使われ方に合わせて。</h3>
+        <p>用途・稼働時間・衛生基準に合わせて、必要な作業を組み合わせてご提案します。単発のスポット作業から、年間の定期契約まで。</p>
+        <ul><li>日常清掃</li><li>定期清掃</li><li>店舗清掃</li><li>建築美装</li><li>カーペット洗浄</li><li>ハウスクリーニング</li><li>グリストラップ清掃</li><li>オゾン脱臭</li></ul>
+        <a class="link" href="#cleaning">清掃業について</a>
       </div>
     </div>
   </section>
 
-  <section class="doors" aria-label="ご用件から選ぶ">
-    <a class="door tea fade" href="#tea">
-      <span class="who">お茶屋さん・菓子メーカー・食品メーカーの方へ</span>
-      <h2>宇治茶・宇治抹茶の<br>製造と卸販売</h2>
-      <p>飲用茶か、菓子・食品の原料か。用途で求められる色・香り・味わいは変わります。何に使うかをお伺いして、仕上がりをご提案します。</p>
-      <ul><li>宇治茶・宇治抹茶の製造</li><li>卸販売</li><li>茶園管理</li><li>農業支援</li></ul>
-      <span class="go">製茶事業を見る</span>
-    </a>
-    <a class="door clean fade" href="#cleaning">
-      <span class="who">飲食店・マンション・オフィス・病院の管理者の方へ</span>
-      <h2>法人向けの<br>清掃</h2>
-      <p>施設の使われ方と、作業できる時間に合わせて組み立てます。単発のスポット作業から、年間の定期契約まで。</p>
-      <ul><li>日常清掃・定期清掃</li><li>店舗清掃・建築美装</li><li>カーペット洗浄</li><li>グリストラップ清掃</li></ul>
-      <span class="go">清掃業を見る</span>
-    </a>
-  </section>
-
-  <section class="story">
-    <div class="fade">
-      <h2><span class="nb">なぜ、</span><span class="nb">お茶と清掃なのか。</span></h2>
-      <p class="lead">ふたつの事業は、ひとりの経営者の歩みからできています。</p>
+  <section class="letter">
+    <div>
+      <h2>代表から</h2>
+      <p class="who">代表取締役　小山なつみ</p>
     </div>
-    <ol class="tl fade">
-      <li><div class="yr">1871年<small>明治4年</small></div><p>京都・淀の地で、代表の家がお茶の仕事を始めます。以来、代々受け継がれてきました。</p></li>
-      <li><div class="yr">家業を離れて<small>清掃業を立ち上げる</small></div><p>代表は一度お茶の商いから離れ、清掃業を始めます。見た目のきれいさだけでなく、その場所を使う人が気持ちよく過ごせる環境をつくる仕事です。</p></li>
-      <li><div class="yr">もう一度、お茶へ<small>八代目として</small></div><p>家の歴史と先代たちの歩みを知るうちに「この歴史を自分の代で終わらせたくない」と、お茶の仕事を再開。京都・宇治田原を中心に、茶畑の管理にも携わっています。</p></li>
-      <li class="now"><div class="yr">2025年12月<small>株式会社茶々を設立</small></div><p>製茶と清掃を一つの会社に。いまの時代に合った形で、宇治茶を全国と世界へ届けることを目指しています。</p></li>
-    </ol>
-  </section>
-
-  <section class="quote">
-    <div class="photo fade">写真：代表 小山なつみ（茶園か作業現場で）</div>
-    <div class="fade">
-      <blockquote>清掃も、お茶も、事業の形は違いますが、その先にいる「人」に向き合う仕事であることに変わりはありません。</blockquote>
-      <cite>代表取締役　小山なつみ（代表メッセージより）</cite>
-      <a class="btn btn-o arrow" href="#company">代表メッセージを読む</a>
+    <div class="body">
+      <p>清掃の仕事を通じて感じてきたのは、目に見えるきれいさだけではなく、その場所を利用する方々が気持ちよく過ごせる環境をつくることの大切さです。</p>
+      <p>一杯のお茶ができるまでには、茶畑があり、育てる人がいて、何代にもわたって受け継がれてきた技術や思いがあります。清掃も、お茶も、事業の形は違いますが、その先にいる「人」に向き合う仕事であることに変わりはありません。</p>
+      <p class="more"><a class="link" href="#company">代表メッセージの全文</a></p>
     </div>
   </section>
 
-  <section class="faq">
-    <div class="fade">
-      <h2>よくあるご質問</h2>
-      <p class="lead">お取引やご依頼の前に、よくいただく質問をまとめました。</p>
+  <section class="qa">
+    <h2>よくいただくご質問</h2>
+    <div class="qa-grid">
+      <dl><dt>菓子や食品に使う宇治抹茶を仕入れたいのですが、相談できますか？</dt><dd>はい。飲用茶の事業者さまのほか、菓子・食品メーカーさま向けにも卸しています。色・香り・味わいの規格は用途で変わるため、何に使うかをお伺いしてから仕上がりをご提案します。</dd></dl>
+      <dl><dt>茶々の宇治茶はどこで作られていますか？</dt><dd>京都・宇治を中心とした茶園のお茶です。代表は宇治田原を中心に、土づくりから被覆・摘採まで茶園の管理にも携わっています。</dd></dl>
+      <dl><dt>どんな施設の清掃を頼めますか？</dt><dd>飲食店、マンション、オフィスビル、商業施設、病院・医療施設など、法人・事業者さまの施設が中心です。</dd></dl>
+      <dl><dt>1回だけの清掃でも頼めますか？</dt><dd>はい。単発のスポット作業から、年間を通じた定期契約まで対応しています。</dd></dl>
+      <dl><dt>飲食店の厨房のグリストラップ清掃もできますか？</dt><dd>はい。厨房排水設備であるグリストラップの清掃と衛生管理に対応しています。</dd></dl>
+      <dl><dt>どこにある会社ですか？</dt><dd>京都市伏見区淀木津町351です。電話は075-631-1452です。</dd></dl>
     </div>
-    <div class="qa fade">
-      <details><summary>菓子や食品に使う宇治抹茶を仕入れたいのですが、相談できますか？</summary><p>はい。飲用茶の事業者さまのほか、菓子・食品メーカーさま向けにも宇治抹茶を卸しています。色・香り・味わいの求められる規格は用途で変わるため、何に使うかをお伺いしたうえで仕上がりをご提案します。</p></details>
-      <details><summary>茶々の宇治茶はどこで作られていますか？</summary><p>京都・宇治を中心とした茶園のお茶です。代表は京都・宇治田原を中心に、土づくりから被覆・摘採まで茶園の管理にも携わっています。</p></details>
-      <details><summary>どんな施設の清掃を頼めますか？</summary><p>飲食店、マンション、オフィスビル、商業施設、病院・医療施設など、法人・事業者さまの施設が中心です。</p></details>
-      <details><summary>1回だけの清掃でも頼めますか？</summary><p>はい。単発のスポット作業から、年間を通じた定期契約まで対応しています。</p></details>
-      <details><summary>飲食店の厨房のグリストラップ清掃もできますか？</summary><p>はい。厨房排水設備であるグリストラップの清掃と衛生管理に対応しています。</p></details>
-      <details><summary>株式会社茶々はどこにある会社ですか？</summary><p>京都市伏見区淀木津町351にあります。お電話は075-631-1452です。</p></details>
+  </section>
+
+  <section class="meishi">
+    <div>
+      <h2>ご連絡先</h2>
+      <p>製茶のご相談、清掃のお見積り、採用についてのお問い合わせは、お電話かフォームでお受けしています。</p>
+      <p style="margin-top:14px"><a class="link" href="#contact">フォームでお問い合わせ</a></p>
+    </div>
+    <div class="card">
+      <span class="co">株式会社 茶々</span>
+      <span>〒613-0911　京都市伏見区淀木津町351</span>
+      <a class="tel" href="tel:0756311452">075-631-1452</a>
+      <span>Instagram　<a href="https://www.instagram.com/k.chacha.official" target="_blank" rel="noopener">@k.chacha.official</a></span>
     </div>
   </section>
 </div>
 
 <!-- ===================== 製茶事業 ===================== -->
 <div class="page" id="p-tea">
-  <section class="phead g">
-    <div class="t">
-      <p class="crumb"><a href="#top">トップ</a>　／　製茶事業</p>
-      <h1>宇治茶・宇治抹茶の<br>製造と卸販売</h1>
-      <p>京都・宇治を中心とした茶園で育てたお茶を、用途に合わせた品質基準で仕上げ、飲用茶の事業者さまや菓子・食品メーカーさまへお届けしています。</p>
-    </div>
-    <div class="photo">写真：被覆した茶園、または摘採の様子（宇治田原・実際の写真）</div>
+  <section class="ptitle">
+    <div><p class="crumb"><a href="#top">トップ</a>　／　製茶事業</p><h1>宇治茶・宇治抹茶の<br>製造と卸販売</h1></div>
+    <p>京都・宇治を中心とした茶園で育てたお茶を、用途に合わせた品質基準で仕上げ、飲用茶の事業者さまや菓子・食品メーカーさまへ卸しています。</p>
   </section>
+  <section class="wide"><div class="ph"><b>写真：宇治田原で管理している茶園（横長）</b><span>撮影メモ：被覆の黒い覆いがかかった茶園か、新芽の時期。人が少し入ると、実際に手を入れている茶園だと伝わります。</span></div></section>
 
-  <section class="year">
-    <h2 class="fade">茶の味は、茶園での一年で決まります。</h2>
-    <p class="lead fade">私たちは茶園の管理から携わっています。工程のひとつひとつに手を掛けることが、安定した品質につながります。</p>
-    <div class="steps fade">
-      <div><i>工程 1</i><b>土づくり</b><p>茶樹が育つ土台を、一年を通して整えます。</p></div>
-      <div><i>工程 2</i><b>被覆</b><p>茶園を覆って日差しを調整し、抹茶に向く葉に育てます。</p></div>
-      <div><i>工程 3</i><b>摘採</b><p>育った新芽を摘み取ります。</p></div>
-      <div><i>工程 4</i><b>製造</b><p>用途ごとの品質基準に合わせて仕上げます。</p></div>
-    </div>
-    <div class="photo fade">写真：茶園の四季、または製造の工程（横長）</div>
-  </section>
-
-  <section class="uses">
-    <h2 class="fade">用途に合わせて、仕上がりを変えます。</h2>
-    <p class="lead fade">色沢・香り・味わい。求められる規格は、飲用か、菓子・食品の原料かによって異なります。</p>
-    <div class="usecols fade">
-      <div><p class="for">お茶屋さん・飲用茶の事業者さま</p><h3>飲用茶として</h3><p>そのまま飲んだときの香りと味わいを大切に。規格に合わせて仕上げ、卸販売します。</p></div>
-      <div><p class="for">菓子・食品メーカーさま</p><h3>菓子・食品の原料として</h3><p>加工したあとの色や風味を考えて仕上げます。お使いになる商品をお聞かせください。</p></div>
-    </div>
-    <table class="spec fade">
-      <tr><th>産地</th><td>京都・宇治を中心とした茶園</td></tr>
-      <tr><th>取扱</th><td>宇治茶／宇治抹茶（製造・卸販売）</td></tr>
-      <tr><th>お取引先</th><td>飲用茶事業者さま、菓子・食品メーカーさま、茶関連事業者さま</td></tr>
-      <tr><th>そのほか</th><td>茶園管理（土づくりから被覆・摘採まで、通年）／農業支援（人手・技術面の支援を通じて、産地の継続に取り組みます）</td></tr>
+  <section>
+    <h2 class="h2s">茶の味は、茶園での一年で決まります。</h2>
+    <p class="lead">私たちは茶園の管理から携わっています。工程のひとつひとつに手を掛けることが、安定した品質につながります。</p>
+    <table class="koutei">
+      <tr><th>工程一</th><td class="w">土づくり</td><td>茶樹が育つ土台を、一年を通して整えます。</td></tr>
+      <tr><th>工程二</th><td class="w">被覆</td><td>茶園を覆って日差しを調整し、抹茶に向く葉に育てます。</td></tr>
+      <tr><th>工程三</th><td class="w">摘採</td><td>育った新芽を摘み取ります。</td></tr>
+      <tr><th>工程四</th><td class="w">製造</td><td>用途ごとの品質基準に合わせて仕上げます。</td></tr>
     </table>
   </section>
 
-  <section class="ask">
-    <div class="fade">
-      <h2>ご相談のときに、<br>教えていただきたいこと</h2>
-      <p>はじめてのお問い合わせでも、下の内容が分かるとご提案が早くなります。分からないところは空けたままで大丈夫です。</p>
+  <section class="uses">
+    <h2 class="h2s">用途によって、仕上がりを変えます。</h2>
+    <p class="lead">色沢・香り・味わい。求められる規格は、飲用か、菓子・食品の原料かで違います。</p>
+    <div class="uses-grid">
+      <div><p class="for">お茶屋さん・飲用茶の事業者さま</p><h3>飲むお茶として</h3><p>そのまま飲んだときの香りと味わいを大切に、規格に合わせて仕上げます。</p></div>
+      <div><p class="for">菓子・食品メーカーさま</p><h3>菓子や食品の原料として</h3><p>加工したあとの色や風味を考えて仕上げます。お使いになる商品をお聞かせください。</p></div>
     </div>
-    <div class="fade">
-      <ol>
-        <li><b>お使いになる用途</b><span>飲用、菓子、パン、飲料、そのほかの食品など</span></li>
-        <li><b>求める色・香り・味わいのイメージ</b><span>今お使いのお茶があれば、その名前でもかまいません</span></li>
-        <li><b>ご希望の量と頻度</b><span>試作の段階か、定期のお取引かも教えてください</span></li>
-        <li><b>ご希望の時期</b><span>新茶の時期など、季節が関わる場合はお早めに</span></li>
-      </ol>
-      <p class="note">見本のご用意や価格は、内容を確認のうえご案内します。</p>
-      <div style="margin-top:28px"><a class="btn btn-g arrow" href="#contact" data-kind="見積依頼">製茶について問い合わせる</a></div>
+    <table class="spec">
+      <tr><th>産地</th><td>京都・宇治を中心とした茶園</td></tr>
+      <tr><th>取扱</th><td>宇治茶／宇治抹茶（製造・卸販売）</td></tr>
+      <tr><th>お取引先</th><td>飲用茶事業者さま、菓子・食品メーカーさま、茶関連事業者さま</td></tr>
+      <tr><th>茶園管理</th><td>土づくりから被覆・摘採まで、茶園を通年で管理しています</td></tr>
+      <tr><th>農業支援</th><td>人手・技術面の支援を通じて、産地の継続に取り組んでいます</td></tr>
+    </table>
+  </section>
+
+  <section class="memo-wrap">
+    <div>
+      <h2 class="h2s">はじめてのご相談は、<br>こんなふうに書いていただければ十分です。</h2>
+      <p>決まっていないことは書かなくて大丈夫です。見本や価格は、内容を確認してからご案内します。</p>
+      <p style="margin-top:22px"><a class="link" href="#contact" data-kind="製茶の相談">製茶について問い合わせる</a></p>
+    </div>
+    <div class="memo">
+      <small>お問い合わせ内容の例</small>
+      焼き菓子に使う宇治抹茶を探しています。焼いたあとも緑色が残るものが希望です。まずは試作用に少量、うまくいけば月ごとに仕入れたいと考えています。今は別の抹茶を使っていますが、香りをもう少し強くしたいです。
     </div>
   </section>
 </div>
 
 <!-- ===================== 清掃業 ===================== -->
 <div class="page" id="p-cleaning">
-  <section class="phead">
-    <div class="t">
-      <p class="crumb"><a href="#top">トップ</a>　／　清掃業</p>
-      <h1>施設の使われ方に<br>合わせた清掃</h1>
-      <p>用途・稼働時間・衛生基準に合わせて、必要な作業を組み合わせてご提案します。単発のスポット作業から、年間を通じた定期契約まで対応します。</p>
-    </div>
-    <div class="photo">写真：茶々のスタッフが実際に作業している様子（顔が写らなくても可）</div>
+  <section class="ptitle">
+    <div><p class="crumb"><a href="#top">トップ</a>　／　清掃業</p><h1>施設の使われ方に<br>合わせた清掃</h1></div>
+    <p>用途・稼働時間・衛生基準に合わせて、必要な作業を組み合わせてご提案します。法人・事業者さまの施設が中心です。</p>
   </section>
 
-  <section class="svc">
-    <h2 class="fade">対応している作業</h2>
-    <p class="lead fade">1つだけのご依頼も、いくつかを組み合わせた定期のご依頼もお受けしています。</p>
-    <div class="svc-list fade">
+  <section>
+    <h2 class="h2s">お受けしている作業</h2>
+    <p class="lead">1つだけのご依頼も、いくつかを組み合わせた定期のご依頼もお受けしています。</p>
+    <div class="menu">
       <div><b>日常清掃</b><span>オフィス・施設の日々の美観を保つ、定常の清掃。</span></div>
       <div><b>定期清掃</b><span>床面洗浄・ワックスなど、周期を決めて行う専門清掃。</span></div>
       <div><b>店舗清掃</b><span>飲食店・商業施設の営業時間に合わせた清掃。</span></div>
@@ -491,60 +459,52 @@ footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:
       <div><b>グリストラップ清掃</b><span>厨房排水設備の清掃と衛生管理。</span></div>
       <div><b>オゾン脱臭</b><span>臭いの元に働きかける脱臭施工。</span></div>
     </div>
-    <p class="span-badge fade">単発のスポット作業から、年間を通じた定期契約まで。</p>
+    <p class="spot"><b>単発のスポット作業</b>から、<b>年間を通じた定期契約</b>まで。</p>
   </section>
 
-  <section class="fac">
-    <div class="fade">
-      <h2>こんな施設を<br>お任せいただいています</h2>
-      <p>法人・事業者さまの施設が中心です。ここにない施設も、まずはご相談ください。</p>
-    </div>
-    <div class="fac-grid fade">
-      <div><small>店舗</small>飲食店</div>
-      <div><small>住まい</small>マンション</div>
-      <div><small>働く場所</small>オフィスビル</div>
-      <div><small>店舗</small>商業施設</div>
-      <div><small>医療</small>病院・医療施設</div>
-      <div><small>そのほか</small>法人施設</div>
-    </div>
+  <section class="where">
+    <h2>お任せいただいている施設</h2>
+    <p class="big"><span>飲食店</span>／<span>マンション</span>／<span>オフィスビル</span>／<span>商業施設</span>／<span>病院・医療施設</span>／<span>そのほかの法人施設</span></p>
+    <p class="sm">ここにない施設も、まずはご相談ください。</p>
   </section>
 
-  <section class="ask">
-    <div class="fade">
-      <h2>お見積りのときに、<br>教えていただきたいこと</h2>
-      <p>下の内容が分かると、お見積りまでが早くなります。分からないところは空けたままで大丈夫です。</p>
+  <section class="memo-wrap">
+    <div>
+      <h2 class="h2s">作業の前と後</h2>
+      <p>同じ場所を同じ角度で撮った写真を並べると、仕事の丁寧さがいちばん伝わります。掲載の許可をいただけた現場から載せていきます。</p>
+      <div class="ba">
+        <div class="ph"><b>写真：作業前</b><span>例：厨房の床、カーペット</span></div>
+        <div class="ph"><b>写真：作業後</b><span>同じ場所・同じ角度で</span></div>
+      </div>
     </div>
-    <div class="fade">
-      <ol>
-        <li><b>施設の種類と場所</b><span>飲食店・マンション・オフィスなど、所在地</span></li>
-        <li><b>清掃したい範囲と広さ</b><span>床、厨房、共用部、カーペットなど。おおよその面積</span></li>
-        <li><b>ご希望の作業と回数</b><span>1回だけか、毎日・毎週・毎月など定期か</span></li>
-        <li><b>作業できる時間帯</b><span>営業時間外・休業日など、作業に入れる時間</span></li>
-      </ol>
-      <div style="margin-top:28px"><a class="btn btn-l arrow" href="#contact" data-kind="見積依頼">清掃の見積りを依頼する</a></div>
+    <div class="sheet">
+      <h3>お見積りのとき、分かる範囲で教えてください</h3>
+      <ul>
+        <li><div>施設の種類と場所<span>飲食店・マンション・オフィスなど、所在地</span></div></li>
+        <li><div>清掃したい範囲と広さ<span>床、厨房、共用部、カーペットなど。おおよその面積</span></div></li>
+        <li><div>ご希望の作業と回数<span>1回だけか、毎日・毎週・毎月などの定期か</span></div></li>
+        <li><div>作業できる時間帯<span>営業時間外・休業日など</span></div></li>
+      </ul>
+      <p style="margin-top:20px"><a class="link" href="#contact" data-kind="清掃の見積り">清掃の見積りを依頼する</a></p>
     </div>
   </section>
 </div>
 
 <!-- ===================== 会社概要 ===================== -->
 <div class="page" id="p-company">
-  <section class="phead">
-    <div class="t">
-      <p class="crumb"><a href="#top">トップ</a>　／　会社概要</p>
-      <h1>会社概要</h1>
-      <p>京都・伏見の淀から、茶づくりと清掃。ふたつの仕事で地域に応える会社です。</p>
-    </div>
-    <div class="photo">写真：淀の本社、または茶園と代表</div>
+  <section class="ptitle">
+    <div><p class="crumb"><a href="#top">トップ</a>　／　会社概要</p><h1>会社概要</h1></div>
+    <p>京都・伏見の淀から、茶づくりと清掃。ふたつの仕事で地域に応える会社です。</p>
   </section>
 
   <section class="msg">
-    <div class="side fade">
-      <h2>代表メッセージ</h2>
-      <div class="photo">写真：代表 小山なつみ</div>
+    <div>
+      <h2 class="h2s">代表メッセージ</h2>
+      <div class="ph"><b>写真：代表 小山なつみ</b><span>撮影メモ：茶園か作業の現場で。かしこまった正面より、仕事をしている姿のほうが伝わります。</span></div>
       <p class="name"><b>小山なつみ</b>代表取締役／八代目</p>
     </div>
-    <div class="body fade">
-      <p class="big">私の家は、京都・淀の地で明治4年からお茶に携わってきました。代々受け継がれてきたお茶の仕事を、私は八代目として受け継いでいます。</p>
+    <div class="body">
+      <p>私の家は、京都・淀の地で明治4年からお茶に携わってきました。代々受け継がれてきたお茶の仕事を、私は八代目として受け継いでいます。</p>
       <p>一方で、私自身は一度、家業としてのお茶の商いから離れ、清掃業を立ち上げました。清掃の仕事を通じて感じてきたのは、目に見えるきれいさだけではなく、その場所を利用する方々が気持ちよく過ごせる環境をつくることの大切さです。</p>
       <p>事業に取り組む中で、自分の家の歴史や、先代たちがお茶に向き合ってきた歩みを改めて知る機会も増えていきました。そして、「この歴史を自分の代で終わらせたくない」という思いが強くなり、もう一度お茶の仕事を始めることを決めました。</p>
       <p>現在は、京都・宇治田原を中心に茶畑の管理にも携わっています。一杯のお茶ができるまでには、茶畑があり、育てる人がいて、何代にもわたって受け継がれてきた技術や思いがあります。私は八代目として、ただ昔から続いてきたものを守るだけではなく、今の時代に合った形で宇治茶の魅力を日本全国、そして世界へ届けていきたいと考えています。</p>
@@ -554,55 +514,39 @@ footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:
   </section>
 
   <section class="prof">
-    <h2 class="fade" style="margin-bottom:30px">会社情報</h2>
-    <div class="prof-wrap">
-      <table class="fade">
-        <tr><th>会社名</th><td>株式会社 茶々</td></tr>
-        <tr><th>代表者</th><td>小山なつみ</td></tr>
-        <tr><th>所在地</th><td>〒613-0911<br>京都市伏見区淀木津町351</td></tr>
-        <tr><th>電話</th><td><a href="tel:0756311452">075-631-1452</a></td></tr>
-        <tr><th>設立</th><td>2025年12月26日</td></tr>
-        <tr><th>資本金</th><td>300万円</td></tr>
-        <tr><th>事業内容</th><td>清掃業／農業支援サービス業／抹茶の生産、製造、販売</td></tr>
-      </table>
-      <div class="mapbox fade">
-        <b>所在地</b>
-        <p>〒613-0911 京都市伏見区淀木津町351</p>
-        <a class="btn btn-o arrow" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%BC%8F%E8%A6%8B%E5%8C%BA%E6%B7%80%E6%9C%A8%E6%B4%A5%E7%94%BA351" target="_blank" rel="noopener">Googleマップで開く</a>
-      </div>
-    </div>
+    <h2 class="h2s" style="margin-bottom:26px">会社情報</h2>
+    <table>
+      <tr><th>会社名</th><td>株式会社 茶々</td></tr>
+      <tr><th>代表者</th><td>小山なつみ</td></tr>
+      <tr><th>所在地</th><td>〒613-0911　京都市伏見区淀木津町351<br><a class="link" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%BC%8F%E8%A6%8B%E5%8C%BA%E6%B7%80%E6%9C%A8%E6%B4%A5%E7%94%BA351" target="_blank" rel="noopener">Googleマップで見る</a></td></tr>
+      <tr><th>電話</th><td><a href="tel:0756311452">075-631-1452</a></td></tr>
+      <tr><th>設立</th><td>2025年12月26日</td></tr>
+      <tr><th>資本金</th><td>300万円</td></tr>
+      <tr><th>事業内容</th><td>清掃業／農業支援サービス業／抹茶の生産、製造、販売</td></tr>
+    </table>
   </section>
 </div>
 
 <!-- ===================== お問い合わせ ===================== -->
 <div class="page" id="p-contact">
-  <section class="phead g">
-    <div class="t">
-      <p class="crumb"><a href="#top">トップ</a>　／　お問い合わせ</p>
-      <h1>お問い合わせ</h1>
-      <p>製茶のご相談、清掃のお見積り、採用についてのお問い合わせを承っています。内容を確認のうえ、担当者よりご連絡します。</p>
-    </div>
-    <div class="photo">写真：淀の本社の外観、または作業の様子</div>
+  <section class="ptitle">
+    <div><p class="crumb"><a href="#top">トップ</a>　／　お問い合わせ</p><h1>お問い合わせ</h1></div>
+    <p>製茶のご相談、清掃のお見積り、採用についてのお問い合わせを承っています。内容を確認のうえ、担当者よりご連絡します。</p>
   </section>
-
   <section class="cwrap">
-    <div class="fade">
-      <h2>お電話で</h2>
-      <div class="telbox">
-        <a href="tel:0756311452">075-631-1452</a>
-        <p>株式会社茶々<br>〒613-0911 京都市伏見区淀木津町351</p>
-        <!-- 受付時間（例：平日9:00〜18:00）を教えていただければここに入れます -->
-      </div>
-      <h2 style="margin-top:50px">Instagram</h2>
-      <p><a href="https://www.instagram.com/k.chacha.official" target="_blank" rel="noopener">@k.chacha.official</a></p>
+    <div class="card">
+      <span class="co">お電話で</span>
+      <a class="tel" href="tel:0756311452">075-631-1452</a>
+      <span>株式会社 茶々　〒613-0911 京都市伏見区淀木津町351</span>
+      <!-- 受付時間（例：平日9:00〜18:00）を教えていただければここに入れます -->
     </div>
-    <form class="fade" onsubmit="event.preventDefault();alert('見本のため、送信はされません。');">
+    <form onsubmit="event.preventDefault();alert('見本のため、送信はされません。');">
       <h2>フォームで</h2>
       <div>
         <label>ご用件<em>必須</em></label>
         <div class="kinds" role="radiogroup">
           <label><input type="radio" name="kind" value="製茶の相談" checked>製茶の相談</label>
-          <label><input type="radio" name="kind" value="見積依頼">清掃の見積り</label>
+          <label><input type="radio" name="kind" value="清掃の見積り">清掃の見積り</label>
           <label><input type="radio" name="kind" value="採用">採用</label>
           <label><input type="radio" name="kind" value="その他">その他</label>
         </div>
@@ -611,65 +555,42 @@ footer .copy{border-top:1px solid #2c3631;padding-top:20px;font-size:12px;color:
       <div><label for="f-name">お名前<em>必須</em></label><input id="f-name" type="text" autocomplete="name" required></div>
       <div><label for="f-mail">メールアドレス<em>必須</em></label><input id="f-mail" type="email" autocomplete="email" required></div>
       <div><label for="f-tel">電話番号</label><input id="f-tel" type="tel" autocomplete="tel"></div>
-      <div><label for="f-body">お問い合わせ内容<em>必須</em></label><textarea id="f-body" required></textarea><p class="hint" id="f-hint">お使いになる用途、ご希望の量と時期などをお書きください。</p></div>
-      <p class="formnote">送信いただいた内容は、お問い合わせへの回答にのみ使います（プライバシーポリシー）。</p>
-      <button class="btn btn-g arrow" type="submit">送信する</button>
+      <div><label for="f-body">お問い合わせ内容<em>必須</em></label><textarea id="f-body" required></textarea><p class="hint" id="f-hint">お使いになる用途、ご希望の量と時期など、決まっていることだけで大丈夫です。</p></div>
+      <p class="hint">送信いただいた内容は、お問い合わせへの回答にのみ使います（<a href="https://chacha-k.com/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>）。</p>
+      <button class="send" type="submit">送信する</button>
     </form>
   </section>
 </div>
 </main>
 
-<section class="cstrip" id="cstrip">
-  <div>
-    <h2><span class="nb">まずは、お気軽に</span><span class="nb">ご相談ください。</span></h2>
-    <p>製茶の卸、清掃のお見積り、採用のお問い合わせを承っています。</p>
-  </div>
-  <div class="acts">
-    <a class="tel" href="tel:0756311452"><small>お電話</small>075-631-1452</a>
-    <a class="btn arrow" href="#contact">フォームで問い合わせる</a>
-  </div>
-</section>
-
 <footer>
-  <div class="fgrid">
-    <div>
-      <a class="brand" href="#top"><b>株式会社茶々</b></a>
-      <p>〒613-0911 京都市伏見区淀木津町351<br>TEL 075-631-1452</p>
-    </div>
-    <ul>
-      <li><a href="#tea">製茶事業</a></li>
-      <li><a href="#cleaning">清掃業</a></li>
-      <li><a href="#company">会社概要</a></li>
-      <li><a href="#contact">お問い合わせ</a></li>
-    </ul>
-    <ul>
-      <li><a href="https://www.instagram.com/k.chacha.official" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://chacha-k.com/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a></li>
-    </ul>
+  <div>
+    <p><b style="color:var(--ink)">株式会社 茶々</b>　〒613-0911 京都市伏見区淀木津町351　TEL 075-631-1452</p>
   </div>
-  <p class="copy">© 株式会社茶々</p>
+  <nav>
+    <a href="#tea">製茶事業</a><a href="#cleaning">清掃業</a><a href="#company">会社概要</a><a href="#contact">お問い合わせ</a>
+    <a href="https://www.instagram.com/k.chacha.official" target="_blank" rel="noopener">Instagram</a>
+  </nav>
 </footer>
 
 <script>
 (function(){
   var pages=['top','tea','cleaning','company','contact'];
-  var titles={top:'株式会社茶々｜京都・淀の宇治抹茶製造卸と法人清掃｜明治4年から続くお茶の家の八代目',tea:'製茶事業｜宇治茶・宇治抹茶の製造と卸販売｜株式会社茶々',cleaning:'清掃業｜飲食店・マンション・オフィスの法人清掃｜株式会社茶々（京都・伏見）',company:'会社概要・代表メッセージ｜株式会社茶々',contact:'お問い合わせ｜株式会社茶々'};
-  var hints={'製茶の相談':'お使いになる用途、ご希望の量と時期などをお書きください。','見積依頼':'施設の種類と場所、清掃したい範囲、ご希望の回数、作業できる時間帯などをお書きください。','採用':'ご希望の仕事（製茶・清掃）や、ご経験があればお書きください。','その他':'お問い合わせの内容をお書きください。'};
-  var nav=document.getElementById('gnav'), mb=document.querySelector('.menu-btn');
+  var titles={top:document.title,tea:'製茶事業｜宇治茶・宇治抹茶の製造と卸販売｜株式会社茶々（京都・淀）',cleaning:'清掃業｜飲食店・マンション・オフィスの法人清掃｜株式会社茶々（京都・伏見）',company:'会社概要・代表メッセージ｜株式会社茶々',contact:'お問い合わせ｜株式会社茶々'};
+  var hints={'製茶の相談':'お使いになる用途、ご希望の量と時期など、決まっていることだけで大丈夫です。','清掃の見積り':'施設の種類と場所、清掃したい範囲、ご希望の回数、作業できる時間帯など、分かる範囲でお書きください。','採用':'ご希望の仕事（製茶・清掃）や、ご経験があればお書きください。','その他':'お問い合わせの内容をお書きください。'};
+  var nav=document.getElementById('gnav'), mb=document.querySelector('.menu-btn'), want=null;
+  function setKind(v){var r=document.querySelector('input[name=kind][value="'+v+'"]'); if(r){r.checked=true; document.getElementById('f-hint').textContent=hints[v]||'';}}
   function show(){
     var id=(location.hash||'#top').slice(1); if(pages.indexOf(id)<0) id='top';
     pages.forEach(function(p){document.getElementById('p-'+p).classList.toggle('on',p===id);});
     document.querySelectorAll('[data-nav]').forEach(function(a){a.classList.toggle('on',a.dataset.nav===id);});
-    document.getElementById('cstrip').style.display=id==='contact'?'none':'';
-    document.title=titles[id];
-    nav.classList.remove('open'); mb.setAttribute('aria-expanded','false');
-    window.scrollTo(0,0); watch();
+    document.title=titles[id]; nav.classList.remove('open'); mb.setAttribute('aria-expanded','false');
+    if(id==='contact'&&want){setKind(want); want=null;}
+    window.scrollTo(0,0);
   }
   mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);});
-  document.addEventListener('click',function(e){var a=e.target.closest('[data-kind]'); if(!a) return; var v=a.dataset.kind==='見積依頼'&&a.textContent.indexOf('製茶')>=0?'製茶の相談':a.dataset.kind; setTimeout(function(){var r=document.querySelector('input[name=kind][value="'+v+'"]'); if(r){r.checked=true; r.dispatchEvent(new Event('change',{bubbles:true}));}},0);});
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-kind]'); if(a) want=a.dataset.kind;});
   document.addEventListener('change',function(e){if(e.target.name==='kind') document.getElementById('f-hint').textContent=hints[e.target.value]||'';});
-  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.12}):null;
-  function watch(){document.querySelectorAll('.page.on .fade:not(.on)').forEach(function(el){io?io.observe(el):el.classList.add('on');});}
   window.addEventListener('hashchange',show); show();
 })();
 </script>
